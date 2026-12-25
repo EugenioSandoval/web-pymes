@@ -2,9 +2,9 @@
 
 // Datos de contacto de la página de venta. Se cambian en el archivo .env.
 return [
-    'nombre' => env('NEGOCIO_NOMBRE', 'Web Pymes Chillán'),
+    'nombre' => env('NEGOCIO_NOMBRE', 'Mostrador Digital'),
     'whatsapp' => env('NEGOCIO_WHATSAPP', '56900000000'), // formato internacional sin "+"
-    'email' => env('NEGOCIO_EMAIL', 'contacto@webpymes.cl'),
+    'email' => env('NEGOCIO_EMAIL', 'contacto@mostradordigital.cl'),
     'ciudad' => env('NEGOCIO_CIUDAD', 'Chillán, Ñuble'),
 
     // Paquetes que aparecen en la página. Precios en CLP, sin IVA.
@@ -52,13 +52,45 @@ return [
         ],
     ],
 
-    // Rubros que aparecen como ejemplos.
-    'rubros' => [
-        ['nombre' => 'Salud', 'detalle' => 'Kinesiología, psicología, nutrición y consultas: reserva de horas, fichas y recordatorios.', 'icono' => 'salud'],
-        ['nombre' => 'Transporte de pasajeros', 'detalle' => 'Buses y transfers: horarios, reserva de pasajes, conductores y flota.', 'icono' => 'bus'],
-        ['nombre' => 'Servicios técnicos', 'detalle' => 'Talleres y mantenciones: cotizaciones, órdenes de trabajo e historial.', 'icono' => 'herramienta'],
-        ['nombre' => 'Estética y bienestar', 'detalle' => 'Peluquerías, barberías y spa: agenda en línea y catálogo de servicios.', 'icono' => 'tijera'],
-        ['nombre' => 'Panaderías y pastelerías', 'detalle' => 'Catálogo, pedidos por encargo para eventos y despacho.', 'icono' => 'pan'],
-        ['nombre' => 'Turismo y agro', 'detalle' => 'Cabañas y productores de Ñuble: reservas, catálogo y cotización por volumen.', 'icono' => 'hoja'],
+    // Lo que hacemos (tarjetas de servicios).
+    'servicios' => [
+        ['icono' => 'monitor', 'titulo' => 'Página web profesional', 'texto' => 'Rápida, adaptada a celular y lista para aparecer en Google.'],
+        ['icono' => 'whatsapp', 'titulo' => 'WhatsApp automático', 'texto' => 'Confirmaciones, recordatorios y avisos que salen solos. Menos inasistencias.'],
+        ['icono' => 'carrito', 'titulo' => 'Tienda y pedidos en línea', 'texto' => 'Catálogo con precios, carrito y pedidos que llegan ordenados.'],
+        ['icono' => 'calendario', 'titulo' => 'Reservas y agenda', 'texto' => 'Tus clientes eligen día y hora; tú ves la agenda de todo el equipo.'],
+        ['icono' => 'documento', 'titulo' => 'Cotizaciones en PDF', 'texto' => 'Crea, envía y sigue cotizaciones con tu logo en minutos.'],
+        ['icono' => 'usuarios', 'titulo' => 'Clientes y trabajadores', 'texto' => 'Fichas, historial, turnos y permisos para cada persona.'],
+        ['icono' => 'grafico', 'titulo' => 'Reportes del negocio', 'texto' => 'Ventas, reservas y pendientes del mes, sin planillas.'],
     ],
+
+    // Pasos para trabajar juntos.
+    'proceso' => [
+        ['icono' => 'mensaje', 'titulo' => 'Conversamos', 'texto' => 'Reunión gratis para entender tu negocio y lo que necesitas.'],
+        ['icono' => 'lapiz', 'titulo' => 'Diseñamos', 'texto' => 'Te mostramos cómo se verá antes de construir nada.'],
+        ['icono' => 'rayo', 'titulo' => 'Construimos', 'texto' => 'Avances semanales que puedes revisar desde tu celular.'],
+        ['icono' => 'cohete', 'titulo' => 'Lanzamos y te acompañamos', 'texto' => 'Te enseñamos a usarlo y seguimos mejorándolo cada mes.'],
+    ],
+
+    // Qué incluye la mensualidad.
+    'mensualidad' => ['Hosting y dominio', 'Certificado de seguridad (candado)', 'Respaldos diarios', 'Soporte por WhatsApp', 'Horas de cambios y mejoras', 'Actualizaciones de seguridad'],
+
+    // Garantías.
+    'garantias' => [
+        ['icono' => 'escudo', 'titulo' => 'Tus datos son tuyos', 'texto' => 'Si algún día te vas, te entregamos todo.'],
+        ['icono' => 'mensaje', 'titulo' => 'Soporte cercano', 'texto' => 'Por WhatsApp, con alguien de la zona.'],
+        ['icono' => 'documento', 'titulo' => 'Precio claro', 'texto' => 'Cotización por escrito, sin letra chica.'],
+        ['icono' => 'lapiz', 'titulo' => 'Apruebas el diseño', 'texto' => 'No construimos hasta que te guste.'],
+    ],
+
+    // Preguntas de la sección "¿Tu negocio ya está en internet?". Edítalas aquí.
+    'preguntas' => [
+        ['icono' => 'celular', 'pregunta' => '¿Todavía no tienes tu tienda en línea?', 'respuesta' => 'Vende las 24 horas, aunque tu local esté cerrado.'],
+        ['icono' => 'hoja', 'pregunta' => '¿Te buscan en Google y no encuentran tus productos ni servicios?', 'respuesta' => 'Muéstralos con fotos, precios y un botón directo a tu WhatsApp.'],
+        ['icono' => 'documento', 'pregunta' => '¿Las cotizaciones te llegan por todos lados y algunas se pierden?', 'respuesta' => 'Tus clientes cotizan en tu web y tú las respondes desde un solo panel.'],
+        ['icono' => 'check', 'pregunta' => '¿Anotas los pedidos en un cuaderno o en el chat?', 'respuesta' => 'Recibe, ordena y sigue cada pedido hasta la entrega.'],
+        ['icono' => 'calendario', 'pregunta' => '¿Tus clientes tienen que llamarte para pedir una hora?', 'respuesta' => 'Que reserven en línea y reciban su confirmación al instante.'],
+        ['icono' => 'usuarios', 'pregunta' => '¿No sabes cuánto vendiste este mes sin sacar la calculadora?', 'respuesta' => 'Mira ventas, clientes y pendientes en reportes simples.'],
+    ],
+
+    // Los rubros (fotos, simulador, calculadora, chat y "antes y después") están en config/rubros.php.
 ];
