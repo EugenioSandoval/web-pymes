@@ -2,10 +2,11 @@
 
 use App\Http\Controllers\DemoClinicaController;
 use App\Http\Controllers\LeadController;
+use App\Http\Controllers\PaginaVentaController;
 use Illuminate\Support\Facades\Route;
 
 // Página de venta
-Route::view('/', 'landing')->name('inicio');
+Route::get('/', PaginaVentaController::class)->name('inicio');
 Route::post('/contacto', [LeadController::class, 'store'])
     ->middleware('throttle:5,1')
     ->name('contacto');

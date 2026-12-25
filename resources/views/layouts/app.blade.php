@@ -4,21 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('titulo', config('negocio.nombre').' | Páginas web y sistemas para pymes')</title>
-    <meta name="description" content="Páginas web, reservas en línea y sistemas de gestión a medida para pymes de {{ config('negocio.ciudad') }}.">
+    <meta name="description" content="@yield('descripcion', 'Páginas web, reservas en línea y sistemas de gestión a medida para pymes de '.config('negocio.ciudad').'.')">
+    <meta property="og:title" content="@yield('titulo', config('negocio.nombre').' | Páginas web y sistemas para pymes')">
+    <meta property="og:description" content="@yield('descripcion', 'Páginas web, reservas en línea y sistemas de gestión a medida para pymes de '.config('negocio.ciudad').'.')">
+    @hasSection('imagen')<meta property="og:image" content="@yield('imagen')">@endif
+    <meta name="theme-color" content="#0f2c3a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    {{-- Las animaciones de entrada solo se activan si hay JavaScript: sin él, todo se ve igual. --}}
+    <script>document.documentElement.classList.add('js')</script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-white font-texto text-tinta antialiased">
     @yield('contenido')
-
-    {{-- Botón flotante de WhatsApp --}}
-    <a href="https://wa.me/{{ config('negocio.whatsapp') }}?text={{ urlencode('Hola, quiero información sobre una página web para mi negocio') }}"
-       target="_blank" rel="noopener"
-       class="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 font-semibold text-white shadow-lg hover:brightness-95"
-       aria-label="Escríbenos por WhatsApp">
-        <x-icono nombre="whatsapp" class="size-6" />
-        <span class="hidden sm:inline">Escríbenos</span>
-    </a>
 </body>
 </html>

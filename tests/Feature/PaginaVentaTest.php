@@ -38,4 +38,28 @@ class PaginaVentaTest extends TestCase
         $this->actingAs($demo)->get('/admin')->assertForbidden();
         $this->actingAs($admin)->get('/admin')->assertOk();
     }
+
+    public function test_el_enlace_de_un_rubro_muestra_la_pagina_adaptada(): void
+    {
+        $this->get('/?rubro=veterinarias')->assertOk()
+            ->assertSee('Software para '.config('rubros.veterinarias.palabra'))
+            ->assertSee('data-activo="veterinarias"', false);
+    }
+
+    public function test_un_rubro_inventado_muestra_la_pagina_general(): void
+    {
+        $this->get('/?rubro=nada')->assertOk()->assertSee('data-elegido=""', false);
+        $this->get('/?rubro[]=x')->assertOk();
+    }
+
+    public function test_todos_los_rubros_se_ven_y_tienen_sus_datos(): void
+    {
+        foreach (config('rubros') as $slug => $rubro) {
+            $this->get('/?rubro='.$slug)->assertOk()->assertSee($rubro['gancho']);
+            $this->assertCount(3, $rubro['funciones'], $slug);
+            $this->assertCount(4, $rubro['chat'], $slug);
+            $this->assertCount(3, $rubro['antes'], $slug);
+            $this->assertCount(3, $rubro['ahora'], $slug);
+        }
+    }
 }
