@@ -76,7 +76,7 @@
     <label class="barra-selector pointer-events-auto flex items-center gap-2 rounded-full bg-white py-1.5 pl-4 pr-2 font-bold shadow-xl shadow-tinta/25 ring-1 ring-stone-300">
         <span class="hidden text-sm font-medium text-stone-600 sm:inline">Viendo</span>
         <span class="sr-only">Cambiar rubro</span>
-        <select id="selector-rubro" class="h-10 max-w-44 cursor-pointer rounded-full bg-transparent pr-1 text-base focus:outline-none">
+        <select id="selector-rubro" class="h-10 max-w-60 cursor-pointer rounded-full bg-transparent pr-1 text-base focus:outline-none">
             @foreach ($rubros as $slug => $item)<option value="{{ $slug }}" @selected($slug === $activo)>{{ $item['corto'] }}</option>@endforeach
         </select>
     </label>

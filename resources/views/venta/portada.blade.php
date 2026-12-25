@@ -19,10 +19,10 @@
     <div class="relative mx-auto max-w-7xl px-4">
         <div class="grid lg:min-h-[37rem] lg:grid-cols-[1.08fr_1fr] lg:gap-10">
             <div class="relative -mt-14 flex flex-col justify-center gap-5 pb-8 lg:mt-0 lg:gap-6 lg:py-14">
-                <h1 class="font-titulo text-[2.1rem] min-[380px]:text-[2.5rem] font-extrabold leading-[1.02] tracking-tight sm:text-6xl xl:text-7xl">
+                <h1 class="font-titulo text-[1.9rem] min-[380px]:text-[2.5rem] font-extrabold leading-[1.02] tracking-tight sm:text-6xl lg:text-5xl xl:text-7xl">
                     Software a medida para
-                    <span class="mt-2 block">
-                        <span class="palabra inline-block rounded-2xl bg-naranja px-3.5 pb-2 pt-0.5 shadow-2xl shadow-black/30 sm:px-5" data-portada="palabra">{{ $r['palabra'] }}</span>
+                    <span class="mt-2 flex min-h-[1.25em] items-center">
+                        <span @class(['palabra inline-block rounded-2xl bg-naranja px-3.5 pb-2 pt-0.5 shadow-2xl shadow-black/30 sm:px-5', 'larga' => mb_strlen($r['palabra']) > 18]) data-portada="palabra">{{ $r['palabra'] }}</span>
                     </span>
                 </h1>
                 <p class="min-h-[3.45rem] max-w-lg text-xl font-semibold leading-snug sm:text-2xl lg:min-h-[4.2rem]" data-portada="gancho">{{ $r['gancho'] }}</p>
@@ -71,7 +71,7 @@
                     <button type="button" data-elegir="{{ $slug }}" aria-pressed="{{ $slug === $activo ? 'true' : 'false' }}" class="miniatura group relative h-24 w-28 shrink-0 snap-start overflow-hidden rounded-xl bg-tinta-2 text-left lg:w-auto">
                         <img src="{{ Formato::foto($item['foto_tarjeta'], 400) }}" alt="" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-110" style="object-position: {{ $item['foco_tarjeta'] }}">
                         <span class="absolute inset-0 bg-gradient-to-t from-tinta via-tinta/40 to-tinta/10"></span>
-                        <span class="absolute inset-x-2.5 bottom-2 text-sm lg:inset-x-2 lg:text-xs xl:inset-x-2.5 xl:text-sm font-bold">{{ $item['corto'] }}</span>
+                        <span class="absolute inset-x-2.5 bottom-2 text-sm lg:inset-x-2 lg:text-xs xl:inset-x-2.5 xl:text-sm font-bold leading-tight">{{ $item['corto'] }}</span>
                         <span class="avance absolute inset-x-0 top-0 h-1 origin-left bg-naranja"></span>
                     </button>
                 @endforeach

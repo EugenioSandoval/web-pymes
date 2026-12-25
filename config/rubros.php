@@ -79,7 +79,7 @@ return [
     ],
 
     'panaderias' => [
-        'nombre' => 'Panaderías y pastelerías', 'corto' => 'Panaderías', 'palabra' => 'panaderías', 'icono' => 'pan',
+        'nombre' => 'Panaderías y pastelerías', 'corto' => 'Panaderías y pastelerías', 'palabra' => 'panaderías y pastelerías', 'icono' => 'pan',
         'foto' => 'img/rubros/panaderias.webp', 'foco' => '62% 40%', // Pexels 7447277
         'foto_tarjeta' => 'img/rubros/panaderias-tarjeta.webp', 'foco_tarjeta' => '50% 60%', // Pexels 7966072
         'alt' => 'Pastelero ordenando la vitrina de su local',

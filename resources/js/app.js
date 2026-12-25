@@ -45,6 +45,7 @@ function iniciarVenta() {
         const palabra = $('[data-portada="palabra"]');
         palabra.textContent = $('b', textos).textContent;
         $('[data-portada="gancho"]').textContent = $('i', textos).textContent;
+        palabra.classList.toggle('larga', palabra.textContent.length > 18); // nombres largos, letra más chica
         palabra.classList.remove('cambia');
         void palabra.offsetWidth; // reinicia la animación
         palabra.classList.add('cambia');
