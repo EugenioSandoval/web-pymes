@@ -27,7 +27,7 @@
                 </label>
                 <div class="mt-8 border-t-2 border-dashed border-stone-300 pt-6">
                     <p class="font-semibold text-stone-600">Dejas de recibir cerca de</p>
-                    <p class="{{ $titulo }} text-5xl tabular-nums text-naranja-oscuro sm:text-7xl" data-sale="resultado">{{ $clp($p['cantidad'] * $p['valor'] * $veces) }}</p>
+                    <p class="{{ $titulo }} text-4xl tabular-nums text-naranja-oscuro min-[380px]:text-5xl sm:text-6xl xl:text-7xl" data-sale="resultado">{{ $clp($p['cantidad'] * $p['valor'] * $veces) }}</p>
                     <p class="font-semibold text-stone-600">al mes</p>
                     <p class="mt-4 text-lg leading-snug">Con recuperar <strong data-sale="faltan">{{ $faltan }} {{ $faltan === 1 ? $p['unidad'][0] : $p['unidad'][1] }}</strong> al mes ya cubres la mensualidad del plan con reservas.</p>
                     <p class="mt-3 text-sm text-stone-600">Cálculo simple con tus números{{ $veces === 4 ? ', en un mes de 4 semanas' : '' }}. Mensualidad de {{ $clp($planReservas['mensual']) }} más IVA; no incluye el valor inicial.</p>

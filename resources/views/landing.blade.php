@@ -20,7 +20,7 @@
     <nav class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3">
         <a href="{{ route('inicio') }}" class="flex items-center gap-2.5">
             <x-logo class="size-9" />
-            <span class="whitespace-nowrap font-titulo text-base font-extrabold tracking-tight min-[380px]:text-lg sm:text-xl">{{ $negocio['nombre'] }}</span>
+            <span class="whitespace-nowrap font-logo text-base font-extrabold tracking-tight min-[380px]:text-lg sm:text-xl">{{ $negocio['nombre'] }}</span>
         </a>
         <div class="hidden items-center gap-1 font-medium text-stone-700 lg:flex">
             @foreach (['#simulador' => 'Pruébalo', '#rubros' => 'Rubros', '#whatsapp' => 'WhatsApp', '#servicios' => 'Qué hacemos', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
@@ -47,7 +47,7 @@
 <footer class="border-t border-white/15 bg-tinta text-white/75">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-            <p class="flex items-center gap-2.5 text-white"><x-logo class="size-8" invertido /><span class="font-titulo text-xl font-extrabold tracking-tight">{{ $negocio['nombre'] }}</span></p>
+            <p class="flex items-center gap-2.5 text-white"><x-logo class="size-8" invertido /><span class="font-logo text-xl font-extrabold tracking-tight">{{ $negocio['nombre'] }}</span></p>
             <p class="mt-3 max-w-sm leading-relaxed">Páginas web y sistemas de gestión para pymes de {{ $negocio['ciudad'] }}.</p>
         </div>
         <div>

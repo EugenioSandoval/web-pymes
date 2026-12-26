@@ -25,7 +25,7 @@
                     @if ($plan['destacado'])<p class="absolute -top-4 left-7 rounded-full bg-naranja-oscuro px-4 py-1.5 text-sm font-bold text-white">Recomendado</p>@endif
                     <h3 class="font-titulo text-2xl font-bold">{{ $plan['nombre'] }}</h3>
                     <p @class(['mt-1.5', 'text-white/75' => $plan['destacado'], 'text-stone-600' => ! $plan['destacado']])>{{ $plan['para'] }}</p>
-                    <p class="mt-6"><span class="text-sm">desde</span> <span class="{{ $titulo }} text-5xl tabular-nums">{{ $clp($plan['desde']) }}</span></p>
+                    <p class="mt-6"><span class="text-sm">desde</span> <span class="{{ $titulo }} text-[2rem] tabular-nums min-[380px]:text-[2.5rem] sm:text-5xl lg:text-4xl xl:text-[2.75rem]">{{ $clp($plan['desde']) }}</span></p>
                     <p class="mt-1 text-lg font-semibold">y {{ $clp($plan['mensual']) }} al mes</p>
                     <ul class="mt-6 flex-1 space-y-3">
                         @foreach ($plan['incluye'] as $item)

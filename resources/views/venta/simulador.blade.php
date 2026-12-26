@@ -14,8 +14,8 @@
                 <div class="relative mx-auto w-full max-w-80 rounded-[2.75rem] bg-tinta p-2.5 shadow-2xl shadow-tinta/30">
                     <div class="flex h-[34rem] flex-col overflow-hidden rounded-[2.2rem] bg-white">
                         <div class="relative h-32 shrink-0 bg-tinta-2">
-                            <img src="{{ Formato::foto($item['foto_tarjeta'], 700) }}" alt="" loading="lazy" class="size-full object-cover" style="object-position: {{ $item['foco_tarjeta'] }}">
-                            <div class="absolute inset-0 bg-gradient-to-t from-tinta/90 to-tinta/10"></div>
+                            <img src="{{ Formato::foto($item['foto'], 700) }}" alt="" loading="lazy" class="size-full object-cover" style="object-position: {{ strtok($item['foco'], ' ') }} 16%">
+                            <div class="absolute inset-0 bg-gradient-to-t from-tinta/90 to-transparent"></div>
                             <p class="absolute inset-x-5 bottom-3 font-titulo text-xl font-bold text-white">{{ $sim['negocio'] }}</p>
                         </div>
                         {{-- Paso 1: elegir --}}

@@ -11,7 +11,7 @@
     <meta name="theme-color" content="#0f2c3a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@108,600..800&family=Onest:wght@400..700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet">
     {{-- Las animaciones de entrada solo se activan si hay JavaScript: sin él, todo se ve igual. --}}
     <script>document.documentElement.classList.add('js')</script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
