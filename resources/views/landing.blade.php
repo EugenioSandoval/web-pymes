@@ -65,8 +65,13 @@
             </ul>
         </div>
     </div>
-    <div class="mx-auto flex max-w-7xl flex-wrap justify-between gap-2 px-4 pb-24 text-sm">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-4 px-4 pb-24 text-sm">
         <span>© {{ date('Y') }} {{ $negocio['nombre'] }}, {{ $negocio['ciudad'] }}</span>
+        {{-- Sello de origen --}}
+        <span class="inline-flex items-center gap-2.5 rounded-full bg-white/8 py-1.5 pl-2 pr-4 text-white ring-1 ring-white/20">
+            <svg viewBox="0 0 36 24" class="h-[18px] w-[26px] shrink-0 rounded-[3px]" aria-hidden="true"><rect width="36" height="24" fill="#fff"/><rect y="12" width="36" height="12" fill="#D52B1E"/><rect width="12" height="12" fill="#0039A6"/><path d="M6 2.6l1.06 3.26h3.43l-2.77 2.02 1.06 3.26L6 9.12l-2.78 2.02 1.06-3.26-2.77-2.02h3.43z" fill="#fff"/></svg>
+            <span>Hecho en la <strong class="font-bold">Región de Ñuble, Chile</strong></span>
+        </span>
         <span>Fotografías: <a href="https://www.pexels.com" class="underline hover:text-white" rel="noopener">Pexels</a></span>
     </div>
 </footer>
