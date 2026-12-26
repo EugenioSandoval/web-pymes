@@ -40,7 +40,7 @@
 <section id="contacto" class="scroll-mt-16 bg-tinta py-16 lg:py-24">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <div class="text-white">
-            <h2 class="{{ $titulo }} text-5xl leading-[1.02] sm:text-7xl">Conversemos de tu negocio</h2>
+            <h2 class="{{ $titulo }} text-4xl leading-[1.04] min-[380px]:text-5xl sm:text-6xl xl:text-7xl">Conversemos de tu negocio</h2>
             <p class="mt-5 max-w-md text-lg text-white/75">Cuéntanos qué necesitas y te contactamos dentro de 24 horas hábiles con una propuesta. La primera reunión es gratis.</p>
             <ul class="mt-8 space-y-4">
                 <li><a href="{{ $whatsapp }}" data-whatsapp target="_blank" rel="noopener" class="flex items-center gap-3 font-bold hover:text-orange-300"><span class="grid size-12 place-items-center rounded-2xl bg-[#075E54]"><x-icono nombre="whatsapp" class="size-6" /></span>Escríbenos por WhatsApp</a></li>

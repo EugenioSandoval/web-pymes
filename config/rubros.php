@@ -15,7 +15,7 @@ return [
     'salud' => [
         'nombre' => 'Salud y kinesiología', 'corto' => 'Salud', 'palabra' => 'centros de salud', 'icono' => 'salud',
         'foto' => 'img/rubros/salud.webp', 'foco' => '62% 50%', // Pexels 20860624
-        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '50% 18%', // Pexels 20860588
+        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '50% 6%', // Pexels 20860588
         'alt' => 'Kinesiólogo ayudando a un paciente con un ejercicio de pierna',
         'gancho' => 'Tu agenda llena, sin vivir al teléfono.',
         'detalle' => 'Reserva de horas, ficha digital y recordatorios para consultas y centros de salud.',
