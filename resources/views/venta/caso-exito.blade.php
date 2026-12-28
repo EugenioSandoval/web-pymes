@@ -1,13 +1,5 @@
 @php
-    // Caso de éxito real: Buses Sancor (autorizado por el cliente). Los módulos son los del mapa de su panel.
-    $panel = [
-        ['icono' => 'documento', 'titulo' => 'Cotizaciones', 'items' => ['Cotizaciones', 'Clientes', 'Contratos', 'Licitaciones']],
-        ['icono' => 'calendario', 'titulo' => 'Viajes', 'items' => ['Programación', 'Viajes por convenio', 'Solicitudes de clientes', 'Demanda']],
-        ['icono' => 'tarjeta', 'titulo' => 'Cobros', 'items' => ['Cobranza', 'Facturación', 'Ganancia', 'Caja chica']],
-        ['icono' => 'bus', 'titulo' => 'Flota', 'items' => ['Vehículos', 'Mantenciones', 'Órdenes de trabajo', 'Combustible']],
-        ['icono' => 'usuarios', 'titulo' => 'Conductores', 'items' => ['Ausencias', 'Pago a conductores', 'Documentos por vencer']],
-        ['icono' => 'monitor', 'titulo' => 'Empresa y sitio web', 'items' => ['Vacaciones', 'Postulaciones', 'Textos y fotos de la web']],
-    ];
+    // Caso de éxito real: Buses Sancor (autorizado por el cliente). 
     $cambios = [
         ['icono' => 'mensaje', 'texto' => 'Las solicitudes de viaje llegan ordenadas desde la web, a cualquier hora, y se convierten en cotización con un clic.'],
         ['icono' => 'calendario', 'texto' => 'Cada viaje queda programado con su bus y su conductor, a la vista de toda la oficina.'],
@@ -50,24 +42,6 @@
                         @endforeach
                     </ul>
                 </div>
-            </div>
-        </div>
-
-        {{-- Mapa del panel --}}
-        <div class="mt-4 rounded-3xl bg-white p-6 ring-1 ring-stone-200 md:p-9">
-            <div class="flex flex-wrap items-end justify-between gap-3">
-                <h3 class="font-titulo text-2xl font-bold sm:text-3xl">Su panel de gestión</h3>
-                <p class="text-stone-600">Cada persona ve solo lo que le corresponde según su rol.</p>
-            </div>
-            <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                @foreach ($panel as $modulo)
-                    <div class="rounded-2xl bg-arena p-5">
-                        <p class="flex items-center gap-3 font-bold"><span class="grid size-10 place-items-center rounded-xl bg-tinta text-white"><x-icono :nombre="$modulo['icono']" class="size-5" /></span>{{ $modulo['titulo'] }}</p>
-                        <ul class="mt-4 flex flex-wrap gap-2">
-                            @foreach ($modulo['items'] as $item)<li class="rounded-full bg-white px-3 py-1 text-sm font-medium text-stone-700 ring-1 ring-stone-300">{{ $item }}</li>@endforeach
-                        </ul>
-                    </div>
-                @endforeach
             </div>
         </div>
 
