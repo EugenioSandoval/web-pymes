@@ -23,7 +23,7 @@
             <span class="whitespace-nowrap font-logo text-base font-extrabold tracking-tight min-[380px]:text-lg sm:text-xl">{{ $negocio['nombre'] }}</span>
         </a>
         <div class="hidden items-center gap-1 font-medium text-stone-700 lg:flex">
-            @foreach (['#simulador' => 'Pruébalo', '#rubros' => 'Rubros', '#caso-exito' => 'Caso de éxito', '#whatsapp' => 'WhatsApp', '#servicios' => 'Qué hacemos', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
+            @foreach (['#simulador' => 'Pruébalo', '#caso-exito' => 'Caso de éxito', '#rubros' => 'Rubros', '#whatsapp' => 'WhatsApp', '#servicios' => 'Qué hacemos', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
                 <a href="{{ $enlace }}" class="whitespace-nowrap rounded-full px-2.5 py-2 hover:bg-arena hover:text-tinta xl:px-3.5">{{ $texto }}</a>
             @endforeach
         </div>
@@ -34,11 +34,11 @@
 <main id="venta" data-activo="{{ $activo }}" data-elegido="{{ $elegido ? '1' : '' }}" data-telefono="{{ $negocio['whatsapp'] }}">
     @include('venta.portada')
     @include('venta.simulador')
+    @include('venta.caso-exito')
     @include('venta.calculadora')
     @include('venta.antes-despues')
     @include('venta.whatsapp')
     @include('venta.rubros')
-    @include('venta.caso-exito')
     @include('venta.preguntas')
     @include('venta.servicios')
     @include('venta.planes')
