@@ -11,7 +11,7 @@
     <div class="mx-auto max-w-7xl px-4">
         <div class="grid items-end gap-6 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
             <div>
-                <p class="inline-flex items-center gap-2 rounded-full bg-naranja-suave px-4 py-1.5 text-sm font-bold text-naranja-oscuro"><x-icono nombre="estrella" class="size-4" />Caso de éxito</p>
+                <p class="inline-flex items-center gap-2 rounded-full bg-naranja-suave px-4 py-1.5 text-sm font-bold text-naranja-oscuro"><x-icono nombre="estrella" class="size-4" />Casos de éxito</p>
                 <h2 class="{{ $titulo }} mt-4 text-4xl leading-[1.04] sm:text-6xl">Buses Sancor maneja su empresa desde un solo sistema</h2>
             </div>
             <p class="text-lg text-stone-600">Empresa de transporte y turismo de Chillán, con más de 30 años en la ruta. Hicimos su web pública y el panel donde administran cotizaciones, viajes, cobros, flota y conductores.</p>

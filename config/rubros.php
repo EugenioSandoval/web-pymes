@@ -151,9 +151,9 @@ return [
 
     'buses' => [
         'nombre' => 'Buses, taxibuses y minibuses', 'corto' => 'Buses', 'palabra' => 'buses y transfers', 'icono' => 'bus',
-        'foto' => 'img/rubros/buses.webp', 'foco' => '60% 50%', // imagen propia retocada, cordillera Pexels 1032671
-        'foto_tarjeta' => 'img/rubros/buses-tarjeta.webp', 'foco_tarjeta' => '32% 50%', // el mismo bus, más cerca
-        'alt' => 'Bus moderno blanco con la cordillera nevada de fondo',
+        'foto' => 'img/rubros/buses.webp', 'foco' => '60% 50%', // imagen propia retocada; volcán Osorno Pexels 11928751, asfalto Pexels 9734784
+        'foto_tarjeta' => 'img/rubros/buses-tarjeta.webp', 'foco_tarjeta' => '16% 50%', // el mismo bus, más cerca
+        'alt' => 'Bus moderno blanco frente al volcán Osorno, en el sur de Chile',
         'foto_fondo' => 'img/rubros/buses-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 28038589
         'foto_dividida' => 'img/rubros/buses-dividida.webp', 'foco_dividida' => 'calc(50% + 4vw) 50%', // el mismo bus, con más cielo y suelo
         'alt_fondo' => 'Pasajero contento a bordo del bus',
