@@ -25,22 +25,12 @@
                     <img src="{{ asset('img/casos/sancor-web.jpg') }}" alt="Portada de la web de Buses Sancor" loading="lazy" width="1440" height="900" class="w-full transition duration-500 group-hover:scale-[1.02]">
                 </div>
             </a>
-            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-                <div class="relative min-h-60 overflow-hidden rounded-3xl bg-tinta-2">
-                    <img src="{{ asset('img/casos/sancor-bus.jpg') }}" alt="Bus de Buses Sancor" loading="lazy" class="absolute inset-0 size-full object-cover" style="object-position: 60% 60%">
-                    <div class="absolute inset-0 bg-gradient-to-t from-tinta/90 via-tinta/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 flex items-end justify-between gap-3 p-5">
-                        <span class="rounded-xl bg-white px-3 py-2"><img src="{{ asset('img/casos/sancor-logo.png') }}" alt="Logo de Buses Sancor" loading="lazy" class="h-8 w-auto"></span>
-                        <span class="text-right text-sm font-semibold text-white">Buses, taxibuses,<br>minibuses y autos</span>
-                    </div>
-                </div>
-                <div class="rounded-3xl bg-tinta p-6 text-white">
-                    <p class="font-titulo text-xl font-bold">En su web</p>
-                    <ul class="mt-3 space-y-2.5 text-white/85">
-                        @foreach (['Cotizador con un asistente que arma la solicitud conversando', 'Flota, destinos y novedades de Facebook al día', 'Postulaciones de "Trabaja con nosotros"'] as $item)
-                            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-naranja"><x-icono nombre="check" class="size-3.5" /></span>{{ $item }}</li>
-                        @endforeach
-                    </ul>
+            <div class="relative min-h-72 overflow-hidden rounded-3xl bg-tinta-2">
+                <img src="{{ asset('img/casos/sancor-bus.jpg') }}" alt="Bus de Buses Sancor" loading="lazy" class="absolute inset-0 size-full object-cover" style="object-position: 60% 60%">
+                <div class="absolute inset-0 bg-gradient-to-t from-tinta/90 via-tinta/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 flex items-end justify-between gap-3 p-5">
+                    <span class="rounded-xl bg-white px-3 py-2"><img src="{{ asset('img/casos/sancor-logo.png') }}" alt="Logo de Buses Sancor" loading="lazy" class="h-8 w-auto"></span>
+                    <span class="text-right text-sm font-semibold text-white">Buses, taxibuses,<br>minibuses y autos</span>
                 </div>
             </div>
         </div>

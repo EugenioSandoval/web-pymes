@@ -71,8 +71,17 @@ h1.font-titulo { letter-spacing: -.04em; word-spacing: .06em; }
 @keyframes listo { 0% { transform: scale(0); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
 .listo { animation: listo .5s cubic-bezier(.2, .8, .2, 1) both; }
 
-/* Calculadora */
-.barra { accent-color: var(--color-naranja-oscuro); height: 1.75rem; cursor: pointer; }
+/* A tu medida */
+.modulo { background: #fff; color: var(--color-tinta); transition: background-color .2s, color .2s, transform .2s; }
+.modulo:hover { transform: translateY(-2px); }
+.modulo:focus-visible { outline-color: var(--color-tinta); }
+.modulo > svg { color: var(--color-naranja-oscuro); }
+.modulo-texto { color: #57534e; }
+.modulo-marca { box-shadow: inset 0 0 0 2px #a8a29e; color: transparent; }
+.modulo[aria-pressed="true"] { background: var(--color-tinta); color: #fff; }
+.modulo[aria-pressed="true"] > svg { color: #fdba74; }
+.modulo[aria-pressed="true"] .modulo-texto { color: rgb(255 255 255 / .8); }
+.modulo[aria-pressed="true"] .modulo-marca { background: var(--color-naranja); box-shadow: none; color: #fff; }
 
 /* Rubros: en computador, la tarjeta bajo el mouse se abre */
 @media (min-width: 64rem) {
@@ -87,18 +96,13 @@ h1.font-titulo { letter-spacing: -.04em; word-spacing: .06em; }
 /* Animaciones de entrada: solo con JavaScript, para que nada quede invisible sin él */
 .js .revelar { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
 .js .revelar.visto { opacity: 1; transform: none; }
-.js .chat .burbuja { opacity: 0; }
-.js .chat.visto .burbuja { animation: entra .45s ease-out both; }
-.js .chat.visto .burbuja:nth-child(2) { animation-delay: .8s; }
-.js .chat.visto .burbuja:nth-child(3) { animation-delay: 1.7s; }
-.js .chat.visto .burbuja:nth-child(4) { animation-delay: 2.5s; }
 
 /* La barra para cambiar de rubro aparece al pasar la portada */
-.js .barra-selector { opacity: 0; visibility: hidden; transform: translateY(20px); transition: opacity .3s, transform .3s, visibility .3s; }
-.js .pasada-portada .barra-selector { opacity: 1; visibility: visible; transform: none; }
+.js #barra-rubro > * { opacity: 0; visibility: hidden; transform: translateY(20px); transition: opacity .3s, transform .3s, visibility .3s; }
+.js #barra-rubro.pasada-portada > * { opacity: 1; visibility: visible; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
-@media print { .js .revelar, .js .chat .burbuja { opacity: 1; transform: none; } }
+@media print { .js .revelar { opacity: 1; transform: none; } }

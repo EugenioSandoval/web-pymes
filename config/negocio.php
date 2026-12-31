@@ -52,15 +52,16 @@ return [
         ],
     ],
 
-    // Lo que hacemos (tarjetas de servicios).
-    'servicios' => [
-        ['icono' => 'monitor', 'titulo' => 'Página web profesional', 'texto' => 'Rápida, adaptada a celular y lista para aparecer en Google.'],
-        ['icono' => 'whatsapp', 'titulo' => 'WhatsApp automático', 'texto' => 'Confirmaciones, recordatorios y avisos que salen solos. Menos inasistencias.'],
-        ['icono' => 'carrito', 'titulo' => 'Tienda y pedidos en línea', 'texto' => 'Catálogo con precios, carrito y pedidos que llegan ordenados.'],
-        ['icono' => 'calendario', 'titulo' => 'Reservas y agenda', 'texto' => 'Tus clientes eligen día y hora; tú ves la agenda de todo el equipo.'],
-        ['icono' => 'documento', 'titulo' => 'Cotizaciones en PDF', 'texto' => 'Crea, envía y sigue cotizaciones con tu logo en minutos.'],
-        ['icono' => 'usuarios', 'titulo' => 'Clientes y trabajadores', 'texto' => 'Fichas, historial, turnos y permisos para cada persona.'],
-        ['icono' => 'grafico', 'titulo' => 'Reportes del negocio', 'texto' => 'Ventas, reservas y pendientes del mes, sin planillas.'],
+    // Lo que el visitante puede marcar en "Tú dices qué necesitas" (el primero parte marcado).
+    'modulos' => [
+        ['icono' => 'monitor', 'titulo' => 'Página web', 'texto' => 'Rápida, para celular y para Google.'],
+        ['icono' => 'calendario', 'titulo' => 'Reservas y agenda', 'texto' => 'Tus clientes eligen día y hora.'],
+        ['icono' => 'carrito', 'titulo' => 'Tienda y pedidos', 'texto' => 'Catálogo con precios y carrito.'],
+        ['icono' => 'documento', 'titulo' => 'Cotizaciones en PDF', 'texto' => 'Con tu logo y en minutos.'],
+        ['icono' => 'whatsapp', 'titulo' => 'Avisos por WhatsApp', 'texto' => 'Confirmaciones y recordatorios solos.'],
+        ['icono' => 'usuarios', 'titulo' => 'Clientes y equipo', 'texto' => 'Fichas, turnos y permisos.'],
+        ['icono' => 'grafico', 'titulo' => 'Reportes', 'texto' => 'Ventas y pendientes del mes.'],
+        ['icono' => 'chispa', 'titulo' => 'Algo propio de mi negocio', 'texto' => 'Nos cuentas y lo construimos.'],
     ],
 
     // Pasos para trabajar juntos.
@@ -70,9 +71,6 @@ return [
         ['icono' => 'rayo', 'titulo' => 'Construimos', 'texto' => 'Avances semanales que puedes revisar desde tu celular.'],
         ['icono' => 'cohete', 'titulo' => 'Lanzamos y te acompañamos', 'texto' => 'Te enseñamos a usarlo y seguimos mejorándolo cada mes.'],
     ],
-
-    // Qué incluye la mensualidad.
-    'mensualidad' => ['Hosting y dominio', 'Certificado de seguridad (candado)', 'Respaldos diarios', 'Soporte por WhatsApp', 'Horas de cambios y mejoras', 'Actualizaciones de seguridad'],
 
     // Garantías.
     'garantias' => [
@@ -84,13 +82,13 @@ return [
 
     // Preguntas de la sección "¿Tu negocio ya está en internet?". Edítalas aquí.
     'preguntas' => [
-        ['icono' => 'celular', 'pregunta' => '¿Todavía no tienes tu tienda en línea?', 'respuesta' => 'Vende las 24 horas, aunque tu local esté cerrado.'],
-        ['icono' => 'hoja', 'pregunta' => '¿Te buscan en Google y no encuentran tus productos ni servicios?', 'respuesta' => 'Muéstralos con fotos, precios y un botón directo a tu WhatsApp.'],
-        ['icono' => 'documento', 'pregunta' => '¿Las cotizaciones te llegan por todos lados y algunas se pierden?', 'respuesta' => 'Tus clientes cotizan en tu web y tú las respondes desde un solo panel.'],
-        ['icono' => 'check', 'pregunta' => '¿Anotas los pedidos en un cuaderno o en el chat?', 'respuesta' => 'Recibe, ordena y sigue cada pedido hasta la entrega.'],
-        ['icono' => 'calendario', 'pregunta' => '¿Tus clientes tienen que llamarte para pedir una hora?', 'respuesta' => 'Que reserven en línea y reciban su confirmación al instante.'],
-        ['icono' => 'usuarios', 'pregunta' => '¿No sabes cuánto vendiste este mes sin sacar la calculadora?', 'respuesta' => 'Mira ventas, clientes y pendientes en reportes simples.'],
+        ['pregunta' => '¿Todavía no tienes tu tienda en línea?', 'respuesta' => 'Vende las 24 horas, aunque tu local esté cerrado.'],
+        ['pregunta' => '¿Te buscan en Google y no encuentran tus productos ni servicios?', 'respuesta' => 'Muéstralos con fotos, precios y un botón directo a tu WhatsApp.'],
+        ['pregunta' => '¿Las cotizaciones te llegan por todos lados y algunas se pierden?', 'respuesta' => 'Tus clientes cotizan en tu web y tú las respondes desde un solo panel.'],
+        ['pregunta' => '¿Anotas los pedidos en un cuaderno o en el chat?', 'respuesta' => 'Recibe, ordena y sigue cada pedido hasta la entrega.'],
+        ['pregunta' => '¿Tus clientes tienen que llamarte para pedir una hora?', 'respuesta' => 'Que reserven en línea y reciban su confirmación al instante.'],
+        ['pregunta' => '¿No sabes cuánto vendiste este mes sin sacar la calculadora?', 'respuesta' => 'Mira ventas, clientes y pendientes en reportes simples.'],
     ],
 
-    // Los rubros (fotos, simulador, calculadora, chat y "antes y después") están en config/rubros.php.
+    // Los rubros (fotos, simulador y "antes y después") están en config/rubros.php.
 ];

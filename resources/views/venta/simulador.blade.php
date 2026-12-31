@@ -68,5 +68,6 @@
                 </div>
             </div>
         @endforeach
+        <p class="mt-10 text-lg text-stone-600">¿Quieres ver un sistema completo funcionando? <a href="{{ route('demo') }}" class="font-bold text-naranja-oscuro underline underline-offset-4 hover:text-tinta">Abre el demo</a></p>
     </div>
 </section>

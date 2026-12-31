@@ -1,14 +1,3 @@
-{{-- Demo --}}
-<section class="bg-naranja">
-    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-4 py-14 text-white md:flex-row md:items-center lg:py-20">
-        <div class="max-w-2xl">
-            <h2 class="{{ $titulo }} text-4xl leading-[1.04] sm:text-6xl">Entra a un sistema completo</h2>
-            <p class="mt-4 text-xl font-semibold leading-snug">Reserva en un centro de salud de ejemplo, pide un presupuesto y mira cómo llega a su panel de gestión.</p>
-        </div>
-        <a href="{{ route('demo') }}" class="group inline-flex shrink-0 items-center gap-2 rounded-full bg-tinta px-8 py-5 text-lg font-bold text-white shadow-2xl shadow-tinta/30 transition hover:-translate-y-0.5">Abrir el demo <x-icono nombre="flecha" class="size-5 transition group-hover:translate-x-1" /></a>
-    </div>
-</section>
-
 {{-- Preguntas frecuentes --}}
 <section class="bg-white py-16 lg:py-24">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.8fr_1.2fr]">
@@ -19,11 +8,11 @@
         </div>
         <div>
             @foreach ([
+                ['¿Y si mi negocio trabaja distinto?', 'Para eso es a medida. Partimos por entender cómo trabajas hoy, y el sistema se ajusta a eso: tus servicios, tus precios, tus horarios y tus palabras.'],
                 ['¿Cuánto se demora?', 'Una web informativa toma entre 1 y 2 semanas. Una plataforma con gestión, entre 4 y 8 semanas según los módulos.'],
                 ['¿Qué incluye la mensualidad?', 'Hosting, dominio, certificado de seguridad, respaldos, soporte y una bolsa de horas al mes para cambios y mejoras.'],
                 ['¿Puedo empezar con la web y después sumar el sistema?', 'Sí. Todo se construye sobre la misma base, así que puedes subir de plan sin empezar de cero.'],
                 ['¿Funciona con WhatsApp?', 'Sí. Podemos enviar confirmaciones, recordatorios y avisos automáticos por WhatsApp, y sumar un asistente que responde preguntas frecuentes.'],
-                ['¿Los datos son míos?', 'Sí. Tus datos y los de tus clientes son tuyos, y si algún día te vas te los entregamos.'],
                 ['¿Necesito saber de computación?', 'No. Te enseñamos a usar el panel y quedamos disponibles por WhatsApp para cualquier duda.'],
                 ['¿Puedo pagar el valor inicial en partes?', 'Sí. Normalmente se paga 50% al empezar y 50% al lanzar, y podemos conversar otras opciones.'],
             ] as [$pregunta, $respuesta])

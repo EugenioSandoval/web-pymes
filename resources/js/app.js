@@ -95,10 +95,8 @@ function iniciarVenta() {
         $('#selector-rubro').value = slug;
         const palabra = $('b', $(`[data-textos="${slug}"]`).content).textContent;
         $$('[data-texto="palabra"]').forEach((t) => { t.textContent = palabra; });
-        const opcion = $(`#campo-rubro option[data-slug="${slug}"]`);
-        opcion.selected = true;
-        const mensaje = encodeURIComponent(`Hola, quiero información para mi negocio. Rubro: ${opcion.textContent}`);
-        $$('[data-whatsapp]').forEach((a) => { a.href = `https://wa.me/${venta.dataset.telefono}?text=${mensaje}`; });
+        $(`#campo-rubro option[data-slug="${slug}"]`).selected = true;
+        actualizarEnlaces();
         const url = new URL(location.href);
         url.searchParams.set('rubro', slug);
         url.hash = '';
@@ -165,16 +163,34 @@ function iniciarVenta() {
         });
     });
 
-    // ---------- Calculadora ----------
-    const mensual = +$('#calculadora').dataset.mensual;
-    $$('[data-calculadora]').forEach((f) => f.addEventListener('input', () => {
-        const cantidad = +f.elements.cantidad.value, valor = +f.elements.valor.value;
-        const faltan = Math.ceil(mensual / valor);
-        $('[data-sale="cantidad"]', f).textContent = cantidad;
-        $('[data-sale="valor"]', f).textContent = pesos(valor);
-        $('[data-sale="resultado"]', f).textContent = pesos(cantidad * valor * +f.dataset.veces);
-        $('[data-sale="faltan"]', f).textContent = `${faltan} ${faltan === 1 ? f.dataset.uno : f.dataset.varios}`;
+    // ---------- A tu medida: lo marcado va en el mensaje de WhatsApp y en el formulario ----------
+    const marcados = () => $$('[data-modulo][aria-pressed="true"]').map((b) => b.dataset.modulo);
+    function actualizarEnlaces() {
+        const rubro = elegido ? $('#campo-rubro').selectedOptions[0].textContent : '';
+        const saludo = 'Hola, quiero información para mi negocio' + (rubro ? `. Rubro: ${rubro}` : '');
+        const lista = marcados();
+        $$('[data-whatsapp]').forEach((a) => {
+            const mensaje = 'conModulos' in a.dataset && lista.length ? `${saludo}. Necesito: ${lista.join(', ')}` : saludo;
+            a.href = `https://wa.me/${venta.dataset.telefono}?text=${encodeURIComponent(mensaje)}`;
+        });
+    }
+    const listaModulos = $('[data-lista]'), modeloLista = $('li', listaModulos).cloneNode(true);
+    $$('[data-modulo]').forEach((b) => b.addEventListener('click', () => {
+        b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+        listaModulos.replaceChildren(...marcados().map((nombre) => {
+            const li = modeloLista.cloneNode(true);
+            $('span', li).textContent = nombre;
+            return li;
+        }));
+        $('[data-lista-vacia]').hidden = listaModulos.children.length > 0;
+        actualizarEnlaces();
     }));
+    $('[data-llevar-modulos]').addEventListener('click', () => {
+        const mensaje = $('#contacto [name="mensaje"]');
+        // No pisa lo que la persona ya haya escrito.
+        if (marcados().length && (!mensaje.value || mensaje.value.startsWith('Necesito: '))) mensaje.value = `Necesito: ${marcados().join(', ')}`;
+    });
+    actualizarEnlaces();
 
     // ---------- Entradas al hacer scroll ----------
     const observador = new IntersectionObserver((entradas) => entradas.forEach((e) => {
@@ -182,5 +198,5 @@ function iniciarVenta() {
         e.target.classList.add('visto');
         observador.unobserve(e.target);
     }), { threshold: 0.15 });
-    $$('.revelar, .chat').forEach((el) => observador.observe(el));
+    $$('.revelar').forEach((el) => observador.observe(el));
 }
