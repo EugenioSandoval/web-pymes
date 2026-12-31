@@ -17,10 +17,12 @@ function iniciarVenta() {
     let turno = 0;
 
     const cargar = (slug) => {
-        const foto = $(`[data-foto="${slug}"]`);
-        if (!foto.src) foto.src = foto.dataset.src;
-        // Si la foto no carga, se cambia igual para no dejar la portada pegada.
-        return Promise.race([foto.decode().catch(() => {}), new Promise((r) => setTimeout(r, 2500))]);
+        const fotos = $$(`[data-foto="${slug}"] img`).map((foto) => {
+            if (!foto.src) foto.src = foto.dataset.src;
+            return foto.decode().catch(() => {});
+        });
+        // Si una foto no carga, se cambia igual para no dejar la portada pegada.
+        return Promise.race([Promise.all(fotos), new Promise((r) => setTimeout(r, 2500))]);
     };
 
     async function mostrarEnPortada(slug) {
