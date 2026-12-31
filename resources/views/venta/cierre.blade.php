@@ -9,7 +9,8 @@
         <div>
             @foreach ([
                 ['¿Y si mi negocio trabaja distinto?', 'Para eso es a medida. Partimos por entender cómo trabajas hoy, y el sistema se ajusta a eso: tus servicios, tus precios, tus horarios y tus palabras.'],
-                ['¿Cuánto se demora?', 'Una web informativa toma entre 1 y 2 semanas. Una plataforma con gestión, entre 4 y 8 semanas según los módulos.'],
+                ['¿Cómo trabajamos?', 'Hacemos el levantamiento de información contigo, desarrollamos y probamos que el sistema funcione impecable. Si todo está bien, lo subimos a producción y queda listo para que tus clientes lo comiencen a usar.'],
+                ['¿Cuánto se demora?', 'Una web informativa toma entre 3 y 4 semanas. Una web con reservas o pedidos, entre 6 y 8 semanas. Una plataforma con gestión, entre 8 y 12 semanas según los módulos. Ese tiempo incluye el levantamiento, el desarrollo y las pruebas.'],
                 ['¿Qué incluye la mensualidad?', 'Hosting, dominio, certificado de seguridad, respaldos, soporte y una bolsa de horas al mes para cambios y mejoras.'],
                 ['¿Puedo empezar con la web y después sumar el sistema?', 'Sí. Todo se construye sobre la misma base, así que puedes subir de plan sin empezar de cero.'],
                 ['¿Funciona con WhatsApp?', 'Sí. Podemos enviar confirmaciones, recordatorios y avisos automáticos por WhatsApp, y sumar un asistente que responde preguntas frecuentes.'],
