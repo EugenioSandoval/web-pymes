@@ -10,7 +10,8 @@
 //   compartir el enlace del rubro por WhatsApp.
 // - 'foco' y 'foco_tarjeta' indican qué parte de la foto no se debe cortar (horizontal vertical).
 // - 'foto_fondo' es opcional: divide la portada en diagonal, con esa segunda foto detrás de la principal.
-//   Lleva también 'foco_fondo' y 'alt_fondo'.
+//   Lleva también 'foco_fondo' y 'alt_fondo'. Con 'foco_dividida' se corre la foto principal para que
+//   el corte no tape a la persona.
 // - El orden de los bloques es el orden en que se muestran; el primero es el que abre la página.
 // - Los negocios, personas y precios del simulador son de ejemplo.
 return [
@@ -60,6 +61,9 @@ return [
         'foto' => 'img/rubros/veterinarias.webp', 'foco' => '40% 20%', // Pexels 6235650
         'foto_tarjeta' => 'img/rubros/veterinarias-tarjeta.webp', 'foco_tarjeta' => '45% 48%', // Pexels 6235664
         'alt' => 'Veterinario revisando a un perro pomerania en la consulta',
+        'foto_fondo' => 'img/rubros/veterinarias-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 39550296
+        'foco_dividida' => '6vw 20%',
+        'alt_fondo' => 'Veterinaria sonriendo con un gatito en brazos',
         'gancho' => 'Vacunas al día y dueños que vuelven.',
         'detalle' => 'Historia clínica por mascota, agenda, vacunas y peluquería.',
         'funciones' => [['documento', 'Historia clínica'], ['calendario', 'Agenda de citas'], ['campana', 'Aviso de vacunas']],
@@ -122,6 +126,9 @@ return [
         'foto' => 'img/rubros/talleres.webp', 'foco' => '55% 35%', // Pexels 6870309
         'foto_tarjeta' => 'img/rubros/talleres-tarjeta.webp', 'foco_tarjeta' => '55% 0%', // Pexels 6870320
         'alt' => 'Mecánico sonriendo mientras revisa una orden en su tablet',
+        'foto_fondo' => 'img/rubros/talleres-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 6870302
+        'foco_dividida' => '4vw 35%',
+        'alt_fondo' => 'El mismo mecánico revisando los frenos de un auto',
         'gancho' => 'Cotiza rápido, entrega a tiempo y que vuelvan.',
         'detalle' => 'Cotizaciones, órdenes de trabajo e historial por patente.',
         'funciones' => [['documento', 'Órdenes de trabajo'], ['auto', 'Historial por patente'], ['whatsapp', 'Aviso de retiro']],
@@ -182,6 +189,8 @@ return [
         'foto' => 'img/rubros/estetica.webp', 'foco' => '62% 35%', // Pexels 25642668
         'foto_tarjeta' => 'img/rubros/estetica-tarjeta.webp', 'foco_tarjeta' => '90% 0%', // otro recorte de la misma foto
         'alt' => 'Esteticista realizando un tratamiento facial',
+        'foto_fondo' => 'img/rubros/estetica-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 25642676
+        'alt_fondo' => 'Esteticista mostrando productos en su salón',
         'gancho' => 'Vende más packs y olvídate del cuaderno.',
         'detalle' => 'Reservas por sala, packs de sesiones y catálogo con precios.',
         'funciones' => [['calendario', 'Reservas por sala'], ['tarjeta', 'Packs de sesiones'], ['campana', 'Recordatorios']],
@@ -202,6 +211,8 @@ return [
         'foto' => 'img/rubros/cabanas.webp', 'foco' => '75% 50%', // Pexels 9956964
         'foto_tarjeta' => 'img/rubros/cabanas-tarjeta.webp', 'foco_tarjeta' => '45% 50%', // otro recorte de la misma foto
         'alt' => 'Terraza de una cabaña de madera frente a un lago con montañas',
+        'foto_fondo' => 'img/rubros/cabanas-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 17318561
+        'alt_fondo' => 'Pareja tomando café en la terraza de una cabaña',
         'gancho' => 'Reservas con abono y sin fechas cruzadas.',
         'detalle' => 'Calendario de disponibilidad, abonos y promociones.',
         'funciones' => [['calendario', 'Disponibilidad'], ['tarjeta', 'Reserva con abono'], ['mensaje', 'Promociones']],
