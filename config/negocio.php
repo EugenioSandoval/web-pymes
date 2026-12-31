@@ -25,7 +25,7 @@ return [
         [
             'nombre' => 'Web con reservas o pedidos',
             'para' => 'Para recibir horas, pedidos o cotizaciones en línea.',
-            'desde' => 600000,
+            'desde' => 900000,
             'mensual' => 50000,
             'destacado' => true,
             'incluye' => [
@@ -39,7 +39,7 @@ return [
         [
             'nombre' => 'Plataforma con gestión',
             'para' => 'Para ordenar clientes, equipo y operación en un solo lugar.',
-            'desde' => 1500000,
+            'desde' => 2000000,
             'mensual' => 100000,
             'destacado' => false,
             'incluye' => [
