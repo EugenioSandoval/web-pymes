@@ -11,10 +11,100 @@
 // - 'foco' y 'foco_tarjeta' indican qué parte de la foto no se debe cortar (horizontal vertical).
 // - 'foto_fondo' es opcional: divide la portada en diagonal, con esa segunda foto detrás de la principal.
 //   Lleva también 'foco_fondo' y 'alt_fondo'. Con 'foco_dividida' se corre la foto principal para que
-//   el corte no tape a la persona.
+//   el corte no tape a la persona, y con 'foto_dividida' se usa otra versión de ella solo en la portada.
 // - El orden de los bloques es el orden en que se muestran; el primero es el que abre la página.
 // - Los negocios, personas y precios del simulador son de ejemplo.
 return [
+
+    'panaderias' => [
+        'nombre' => 'Panaderías y pastelerías', 'corto' => 'Panaderías y pastelerías', 'palabra' => 'panaderías y pastelerías', 'icono' => 'pan',
+        'foto' => 'img/rubros/panaderias.webp', 'foco' => '70% 20%', // Pexels 8477963
+        'foto_tarjeta' => 'img/rubros/panaderias-tarjeta.webp', 'foco_tarjeta' => '50% 25%', // Pexels 8478178
+        'alt' => 'Pastelero sonriendo mientras decora una torta',
+        'foto_fondo' => 'img/rubros/panaderias-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 19029378
+        'alt_fondo' => 'Panadero que trae dos bandejas llenas de pan',
+        'gancho' => 'Encargos ordenados y ninguna torta olvidada.',
+        'detalle' => 'Catálogo con precios, encargos por fecha de entrega y despacho.',
+        'funciones' => [['carrito', 'Pedidos en línea'], ['calendario', 'Entregas por día'], ['grafico', 'Ventas por producto']],
+        'simulador' => [
+            'negocio' => 'Pastelería La Nogalina', 'accion' => 'Encargar', 'pregunta_hora' => '¿Cuándo lo retiras?',
+            'servicios' => [['Torta selva negra, 20 personas', 32000], ['Kuchen de nuez', 14000], ['24 berlines de crema', 19000]],
+            'horas' => ['Vie 17:00', 'Sáb 10:00', 'Sáb 13:00', 'Dom 11:00'],
+            'panel' => 'Encargos de la semana', 'contador' => 'Encargos', 'cantidad' => 18, 'total' => 438000,
+            'filas' => [['Jue 12:00', 'Torta de mil hojas · 15 pers.'], ['Vie 16:00', '30 empanadas de pino'], ['Sáb 11:00', 'Torta de novios · 60 pers.']],
+        ],
+        'antes' => ['Encargos en un cuaderno o en el WhatsApp personal', 'Pedidos olvidados el día del evento', 'Llamadas para preguntar precios y sabores'],
+        'ahora' => ['Catálogo con precios y fecha de entrega', 'Lista de producción del día armada sola', 'Aviso al cliente cuando su pedido está listo'],
+        'resultado' => 'Más encargos para eventos y cero sorpresas el sábado.',
+    ],
+
+    'veterinarias' => [
+        'nombre' => 'Veterinarias', 'corto' => 'Veterinarias', 'palabra' => 'veterinarias', 'icono' => 'huella',
+        'foto' => 'img/rubros/veterinarias.webp', 'foco' => '40% 20%', // Pexels 6235650
+        'foto_tarjeta' => 'img/rubros/veterinarias-tarjeta.webp', 'foco_tarjeta' => '45% 48%', // Pexels 6235664
+        'alt' => 'Veterinario revisando a un perro pomerania en la consulta',
+        'foto_fondo' => 'img/rubros/veterinarias-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 39550296
+        'foco_dividida' => '6vw 20%',
+        'alt_fondo' => 'Veterinaria sonriendo con un gatito en brazos',
+        'gancho' => 'Vacunas al día y dueños que vuelven.',
+        'detalle' => 'Historia clínica por mascota, agenda, vacunas y peluquería.',
+        'funciones' => [['documento', 'Historia clínica'], ['calendario', 'Agenda de citas'], ['campana', 'Aviso de vacunas']],
+        'simulador' => [
+            'negocio' => 'Veterinaria Patitas', 'accion' => 'Reservar hora', 'pregunta_hora' => 'Elige tu hora',
+            'servicios' => [['Control general', 22000], ['Vacuna antirrábica', 18000], ['Baño y peluquería', 25000]],
+            'horas' => ['10:00', '12:30', '16:15', '17:30'],
+            'panel' => 'Pacientes de hoy', 'contador' => 'Mascotas de hoy', 'cantidad' => 12, 'total' => 264000,
+            'filas' => [['09:30', 'Luna · Control'], ['11:00', 'Rocky · Vacuna'], ['15:30', 'Michi · Peluquería']],
+        ],
+        'antes' => ['Fichas en papel que se pierden', 'Vacunas que el dueño olvida', 'Consulta y peluquería mezcladas en un cuaderno'],
+        'ahora' => ['Historia clínica de cada mascota con sus exámenes', 'Aviso automático de vacunas y controles', 'Agenda separada para consulta y peluquería'],
+        'resultado' => 'Mascotas al día y dueños que vuelven sin que los llames.',
+    ],
+
+    'talleres' => [
+        'nombre' => 'Talleres y servicios técnicos', 'corto' => 'Talleres', 'palabra' => 'talleres', 'icono' => 'herramienta',
+        'foto' => 'img/rubros/talleres.webp', 'foco' => '55% 35%', // Pexels 6870309
+        'foto_tarjeta' => 'img/rubros/talleres-tarjeta.webp', 'foco_tarjeta' => '55% 0%', // Pexels 6870320
+        'alt' => 'Mecánico sonriendo mientras revisa una orden en su tablet',
+        'foto_fondo' => 'img/rubros/talleres-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 6870302
+        'foco_dividida' => '4vw 35%',
+        'alt_fondo' => 'El mismo mecánico revisando los frenos de un auto',
+        'gancho' => 'Cotiza rápido, entrega a tiempo y que vuelvan.',
+        'detalle' => 'Cotizaciones, órdenes de trabajo e historial por patente.',
+        'funciones' => [['documento', 'Órdenes de trabajo'], ['auto', 'Historial por patente'], ['whatsapp', 'Aviso de retiro']],
+        'simulador' => [
+            'negocio' => 'Taller Los Robles', 'accion' => 'Agendar', 'pregunta_hora' => '¿Cuándo lo traes?',
+            'servicios' => [['Cambio de aceite y filtro', 45000], ['Revisión de frenos', 25000], ['Mantención 30.000 km', 120000]],
+            'horas' => ['Lun 09:00', 'Lun 15:00', 'Mar 10:30', 'Mié 09:00'],
+            'panel' => 'Órdenes de trabajo', 'contador' => 'Autos en agenda', 'cantidad' => 8, 'total' => 640000,
+            'filas' => [['En taller', 'Toyota Yaris · Frenos'], ['Listo', 'Kia Rio · Mantención'], ['Cotizado', 'Hyundai Accent · Embrague']],
+        ],
+        'antes' => ['Presupuestos en papel que se pierden', 'Clientes que llaman a preguntar si su auto está listo', 'Sin historial de lo que se le hizo a cada vehículo'],
+        'ahora' => ['Cotización en PDF enviada por WhatsApp', 'Estado de cada orden y aviso de retiro', 'Historial completo por patente'],
+        'resultado' => 'Clientes que vuelven y menos tiempo al teléfono.',
+    ],
+
+    'cabanas' => [
+        'nombre' => 'Cabañas y turismo rural', 'corto' => 'Cabañas', 'palabra' => 'cabañas', 'icono' => 'hoja',
+        'foto' => 'img/rubros/cabanas.webp', 'foco' => '75% 50%', // Pexels 9956964
+        'foto_tarjeta' => 'img/rubros/cabanas-tarjeta.webp', 'foco_tarjeta' => '45% 50%', // otro recorte de la misma foto
+        'alt' => 'Terraza de una cabaña de madera frente a un lago con montañas',
+        'foto_fondo' => 'img/rubros/cabanas-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 17318561
+        'alt_fondo' => 'Pareja tomando café en la terraza de una cabaña',
+        'gancho' => 'Reservas con abono y sin fechas cruzadas.',
+        'detalle' => 'Calendario de disponibilidad, abonos y promociones.',
+        'funciones' => [['calendario', 'Disponibilidad'], ['tarjeta', 'Reserva con abono'], ['mensaje', 'Promociones']],
+        'simulador' => [
+            'negocio' => 'Cabañas Las Trancas', 'accion' => 'Reservar', 'pregunta_hora' => 'Elige tus fechas',
+            'servicios' => [['Cabaña para 4, por noche', 75000], ['Cabaña para 6, por noche', 95000], ['Domo con tinaja, por noche', 110000]],
+            'horas' => ['8 al 10', '15 al 17', '22 al 24', '29 al 31'],
+            'panel' => 'Reservas del mes', 'contador' => 'Reservas', 'cantidad' => 13, 'total' => 1840000,
+            'filas' => [['1 al 3', 'Cabaña 2 · Familia Soto'], ['5 al 7', 'Domo 1 · Paula y Andrés'], ['8 al 10', 'Cabaña 4 · Abono pagado']],
+        ],
+        'antes' => ['Reservas por teléfono y transferencias que revisar', 'Dos familias para la misma fecha', 'Temporada baja sin cómo ofrecer promociones'],
+        'ahora' => ['Calendario de disponibilidad en la web', 'Reserva con abono y confirmación', 'Lista de clientes para avisar promociones'],
+        'resultado' => 'Más noches ocupadas, también en temporada baja.',
+    ],
 
     'dental' => [
         'nombre' => 'Clínicas dentales', 'corto' => 'Dental', 'palabra' => 'clínicas dentales', 'icono' => 'diente',
@@ -41,6 +131,9 @@ return [
         'foto' => 'img/rubros/salud.webp', 'foco' => '50% 20%', // Pexels 8460414
         'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '40% 0%', // Pexels 8460412
         'alt' => 'Profesional de la salud junto a una paciente sonriendo',
+        'foto_fondo' => 'img/rubros/salud-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 8460373
+        'foto_dividida' => 'img/rubros/salud-dividida.webp', 'foco_dividida' => '45% 20%', // la misma foto, alargada a la izquierda
+        'alt_fondo' => 'La misma profesional recibiendo en la puerta del centro de salud',
         'gancho' => 'Tu agenda llena, sin vivir al teléfono.',
         'detalle' => 'Reserva de horas, ficha digital y recordatorios para consultas y centros de salud.',
         'funciones' => [['calendario', 'Reservas en línea'], ['documento', 'Ficha digital'], ['campana', 'Recordatorios']],
@@ -56,56 +149,14 @@ return [
         'resultado' => 'Agenda más llena y recepción libre para atender.',
     ],
 
-    'veterinarias' => [
-        'nombre' => 'Veterinarias', 'corto' => 'Veterinarias', 'palabra' => 'veterinarias', 'icono' => 'huella',
-        'foto' => 'img/rubros/veterinarias.webp', 'foco' => '40% 20%', // Pexels 6235650
-        'foto_tarjeta' => 'img/rubros/veterinarias-tarjeta.webp', 'foco_tarjeta' => '45% 48%', // Pexels 6235664
-        'alt' => 'Veterinario revisando a un perro pomerania en la consulta',
-        'foto_fondo' => 'img/rubros/veterinarias-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 39550296
-        'foco_dividida' => '6vw 20%',
-        'alt_fondo' => 'Veterinaria sonriendo con un gatito en brazos',
-        'gancho' => 'Vacunas al día y dueños que vuelven.',
-        'detalle' => 'Historia clínica por mascota, agenda, vacunas y peluquería.',
-        'funciones' => [['documento', 'Historia clínica'], ['calendario', 'Agenda de citas'], ['campana', 'Aviso de vacunas']],
-        'simulador' => [
-            'negocio' => 'Veterinaria Patitas', 'accion' => 'Reservar hora', 'pregunta_hora' => 'Elige tu hora',
-            'servicios' => [['Control general', 22000], ['Vacuna antirrábica', 18000], ['Baño y peluquería', 25000]],
-            'horas' => ['10:00', '12:30', '16:15', '17:30'],
-            'panel' => 'Pacientes de hoy', 'contador' => 'Mascotas de hoy', 'cantidad' => 12, 'total' => 264000,
-            'filas' => [['09:30', 'Luna · Control'], ['11:00', 'Rocky · Vacuna'], ['15:30', 'Michi · Peluquería']],
-        ],
-        'antes' => ['Fichas en papel que se pierden', 'Vacunas que el dueño olvida', 'Consulta y peluquería mezcladas en un cuaderno'],
-        'ahora' => ['Historia clínica de cada mascota con sus exámenes', 'Aviso automático de vacunas y controles', 'Agenda separada para consulta y peluquería'],
-        'resultado' => 'Mascotas al día y dueños que vuelven sin que los llames.',
-    ],
-
-    'panaderias' => [
-        'nombre' => 'Panaderías y pastelerías', 'corto' => 'Panaderías y pastelerías', 'palabra' => 'panaderías y pastelerías', 'icono' => 'pan',
-        'foto' => 'img/rubros/panaderias.webp', 'foco' => '70% 20%', // Pexels 8477963
-        'foto_tarjeta' => 'img/rubros/panaderias-tarjeta.webp', 'foco_tarjeta' => '50% 25%', // Pexels 8478178
-        'alt' => 'Pastelero sonriendo mientras decora una torta',
-        'foto_fondo' => 'img/rubros/panaderias-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 19029378
-        'alt_fondo' => 'Panadero que trae dos bandejas llenas de pan',
-        'gancho' => 'Encargos ordenados y ninguna torta olvidada.',
-        'detalle' => 'Catálogo con precios, encargos por fecha de entrega y despacho.',
-        'funciones' => [['carrito', 'Pedidos en línea'], ['calendario', 'Entregas por día'], ['grafico', 'Ventas por producto']],
-        'simulador' => [
-            'negocio' => 'Pastelería La Nogalina', 'accion' => 'Encargar', 'pregunta_hora' => '¿Cuándo lo retiras?',
-            'servicios' => [['Torta selva negra, 20 personas', 32000], ['Kuchen de nuez', 14000], ['24 berlines de crema', 19000]],
-            'horas' => ['Vie 17:00', 'Sáb 10:00', 'Sáb 13:00', 'Dom 11:00'],
-            'panel' => 'Encargos de la semana', 'contador' => 'Encargos', 'cantidad' => 18, 'total' => 438000,
-            'filas' => [['Jue 12:00', 'Torta de mil hojas · 15 pers.'], ['Vie 16:00', '30 empanadas de pino'], ['Sáb 11:00', 'Torta de novios · 60 pers.']],
-        ],
-        'antes' => ['Encargos en un cuaderno o en el WhatsApp personal', 'Pedidos olvidados el día del evento', 'Llamadas para preguntar precios y sabores'],
-        'ahora' => ['Catálogo con precios y fecha de entrega', 'Lista de producción del día armada sola', 'Aviso al cliente cuando su pedido está listo'],
-        'resultado' => 'Más encargos para eventos y cero sorpresas el sábado.',
-    ],
-
     'buses' => [
         'nombre' => 'Buses, taxibuses y minibuses', 'corto' => 'Buses', 'palabra' => 'buses y transfers', 'icono' => 'bus',
         'foto' => 'img/rubros/buses.webp', 'foco' => '60% 50%', // imagen propia retocada, cordillera Pexels 1032671
         'foto_tarjeta' => 'img/rubros/buses-tarjeta.webp', 'foco_tarjeta' => '32% 50%', // el mismo bus, más cerca
         'alt' => 'Bus moderno blanco con la cordillera nevada de fondo',
+        'foto_fondo' => 'img/rubros/buses-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 28038589
+        'foto_dividida' => 'img/rubros/buses-dividida.webp', 'foco_dividida' => 'calc(50% + 4vw) 50%', // el mismo bus, con más cielo y suelo
+        'alt_fondo' => 'Pasajero contento a bordo del bus',
         'gancho' => 'Cotiza viajes en minutos y sal con los asientos llenos.',
         'detalle' => 'Pasajes, cotización de viajes especiales, flota, conductores y pagos.',
         'funciones' => [['documento', 'Cotizador de viajes'], ['bus', 'Flota y conductores'], ['calendario', 'Salidas del día']],
@@ -119,29 +170,6 @@ return [
         'antes' => ['Cotizaciones hechas a mano y enviadas tarde', 'Buses que salen con asientos vacíos', 'Turnos de conductores en planillas de papel'],
         'ahora' => ['Cotización en PDF en minutos, por correo o WhatsApp', 'Venta de pasajes en línea con cupos al instante', 'Conductores, flota y pagos en el mismo panel'],
         'resultado' => 'Más viajes especiales cerrados y buses más llenos.',
-    ],
-
-    'talleres' => [
-        'nombre' => 'Talleres y servicios técnicos', 'corto' => 'Talleres', 'palabra' => 'talleres', 'icono' => 'herramienta',
-        'foto' => 'img/rubros/talleres.webp', 'foco' => '55% 35%', // Pexels 6870309
-        'foto_tarjeta' => 'img/rubros/talleres-tarjeta.webp', 'foco_tarjeta' => '55% 0%', // Pexels 6870320
-        'alt' => 'Mecánico sonriendo mientras revisa una orden en su tablet',
-        'foto_fondo' => 'img/rubros/talleres-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 6870302
-        'foco_dividida' => '4vw 35%',
-        'alt_fondo' => 'El mismo mecánico revisando los frenos de un auto',
-        'gancho' => 'Cotiza rápido, entrega a tiempo y que vuelvan.',
-        'detalle' => 'Cotizaciones, órdenes de trabajo e historial por patente.',
-        'funciones' => [['documento', 'Órdenes de trabajo'], ['auto', 'Historial por patente'], ['whatsapp', 'Aviso de retiro']],
-        'simulador' => [
-            'negocio' => 'Taller Los Robles', 'accion' => 'Agendar', 'pregunta_hora' => '¿Cuándo lo traes?',
-            'servicios' => [['Cambio de aceite y filtro', 45000], ['Revisión de frenos', 25000], ['Mantención 30.000 km', 120000]],
-            'horas' => ['Lun 09:00', 'Lun 15:00', 'Mar 10:30', 'Mié 09:00'],
-            'panel' => 'Órdenes de trabajo', 'contador' => 'Autos en agenda', 'cantidad' => 8, 'total' => 640000,
-            'filas' => [['En taller', 'Toyota Yaris · Frenos'], ['Listo', 'Kia Rio · Mantención'], ['Cotizado', 'Hyundai Accent · Embrague']],
-        ],
-        'antes' => ['Presupuestos en papel que se pierden', 'Clientes que llaman a preguntar si su auto está listo', 'Sin historial de lo que se le hizo a cada vehículo'],
-        'ahora' => ['Cotización en PDF enviada por WhatsApp', 'Estado de cada orden y aviso de retiro', 'Historial completo por patente'],
-        'resultado' => 'Clientes que vuelven y menos tiempo al teléfono.',
     ],
 
     'lavado' => [
@@ -204,27 +232,5 @@ return [
         'antes' => ['Horas pedidas por mensaje y anotadas en papel', 'Packs que nadie sabe cuántas sesiones llevan', 'Una agenda que solo ve una persona'],
         'ahora' => ['Reserva en línea con servicios y precios', 'Sesiones usadas y pendientes de cada pack', 'Agenda por sala que ve todo el equipo'],
         'resultado' => 'Salas ocupadas y más packs vendidos.',
-    ],
-
-    'cabanas' => [
-        'nombre' => 'Cabañas y turismo rural', 'corto' => 'Cabañas', 'palabra' => 'cabañas', 'icono' => 'hoja',
-        'foto' => 'img/rubros/cabanas.webp', 'foco' => '75% 50%', // Pexels 9956964
-        'foto_tarjeta' => 'img/rubros/cabanas-tarjeta.webp', 'foco_tarjeta' => '45% 50%', // otro recorte de la misma foto
-        'alt' => 'Terraza de una cabaña de madera frente a un lago con montañas',
-        'foto_fondo' => 'img/rubros/cabanas-fondo.webp', 'foco_fondo' => '100% 0%', // Pexels 17318561
-        'alt_fondo' => 'Pareja tomando café en la terraza de una cabaña',
-        'gancho' => 'Reservas con abono y sin fechas cruzadas.',
-        'detalle' => 'Calendario de disponibilidad, abonos y promociones.',
-        'funciones' => [['calendario', 'Disponibilidad'], ['tarjeta', 'Reserva con abono'], ['mensaje', 'Promociones']],
-        'simulador' => [
-            'negocio' => 'Cabañas Las Trancas', 'accion' => 'Reservar', 'pregunta_hora' => 'Elige tus fechas',
-            'servicios' => [['Cabaña para 4, por noche', 75000], ['Cabaña para 6, por noche', 95000], ['Domo con tinaja, por noche', 110000]],
-            'horas' => ['8 al 10', '15 al 17', '22 al 24', '29 al 31'],
-            'panel' => 'Reservas del mes', 'contador' => 'Reservas', 'cantidad' => 13, 'total' => 1840000,
-            'filas' => [['1 al 3', 'Cabaña 2 · Familia Soto'], ['5 al 7', 'Domo 1 · Paula y Andrés'], ['8 al 10', 'Cabaña 4 · Abono pagado']],
-        ],
-        'antes' => ['Reservas por teléfono y transferencias que revisar', 'Dos familias para la misma fecha', 'Temporada baja sin cómo ofrecer promociones'],
-        'ahora' => ['Calendario de disponibilidad en la web', 'Reserva con abono y confirmación', 'Lista de clientes para avisar promociones'],
-        'resultado' => 'Más noches ocupadas, también en temporada baja.',
     ],
 ];
