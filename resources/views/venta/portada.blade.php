@@ -8,7 +8,7 @@
         @foreach ($rubros as $slug => $item)
             <div data-foto="{{ $slug }}" @class(['foto-portada absolute inset-0', 'activa' => $slug === $activo, 'dividida' => isset($item['foto_fondo'])]) @if ($slug !== $activo) aria-hidden="true" @endif>
                 {{-- Con 'foto_fondo' la portada se divide en diagonal: la principal va adelante y esa otra más atrás. --}}
-                @foreach (array_filter(['principal' => [$item['foto'], $item['foco'], $item['alt']], 'fondo' => isset($item['foto_fondo']) ? [$item['foto_fondo'], $item['foco_fondo'], $item['alt_fondo']] : null]) as $capa => [$foto, $foco, $alt])
+                @foreach (array_filter(['principal' => [$item['foto'], $item['foco_dividida'] ?? $item['foco'], $item['alt']], 'fondo' => isset($item['foto_fondo']) ? [$item['foto_fondo'], $item['foco_fondo'], $item['alt_fondo']] : null]) as $capa => [$foto, $foco, $alt])
                     <img alt="{{ $alt }}" class="{{ $capa }} absolute inset-0 size-full object-cover" style="object-position: {{ $foco }}"
                         @if ($slug === $activo) src="{{ Formato::foto($foto, 1600) }}" fetchpriority="high" @else data-src="{{ Formato::foto($foto, 1600) }}" @endif>
                 @endforeach
