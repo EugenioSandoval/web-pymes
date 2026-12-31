@@ -23,7 +23,7 @@
             <span class="whitespace-nowrap font-logo text-base font-extrabold tracking-tight min-[380px]:text-lg sm:text-xl">{{ $negocio['nombre'] }}</span>
         </a>
         <div class="hidden items-center gap-1 font-medium text-stone-700 lg:flex">
-            @foreach (['#simulador' => 'Pruébalo', '#caso-exito' => 'Caso de éxito', '#rubros' => 'Rubros', '#whatsapp' => 'WhatsApp', '#servicios' => 'Qué hacemos', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
+            @foreach (['#simulador' => 'Pruébalo', '#caso-exito' => 'Caso de éxito', '#a-medida' => 'A tu medida', '#rubros' => 'Rubros', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
                 <a href="{{ $enlace }}" class="whitespace-nowrap rounded-full px-2.5 py-2 hover:bg-arena hover:text-tinta xl:px-3.5">{{ $texto }}</a>
             @endforeach
         </div>
@@ -35,12 +35,10 @@
     @include('venta.portada')
     @include('venta.simulador')
     @include('venta.caso-exito')
-    @include('venta.calculadora')
+    @include('venta.a-medida')
     @include('venta.antes-despues')
-    @include('venta.whatsapp')
     @include('venta.rubros')
     @include('venta.preguntas')
-    @include('venta.servicios')
     @include('venta.planes')
     @include('venta.cierre')
 </main>
@@ -79,7 +77,7 @@
 
 {{-- Barra flotante: cambiar de rubro sin volver arriba y escribir por WhatsApp --}}
 <div id="barra-rubro" class="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 p-3 sm:p-5">
-    <label class="barra-selector pointer-events-auto flex items-center gap-2 rounded-full bg-white py-1.5 pl-4 pr-2 font-bold shadow-xl shadow-tinta/25 ring-1 ring-stone-300">
+    <label class="pointer-events-auto flex items-center gap-2 rounded-full bg-white py-1.5 pl-4 pr-2 font-bold shadow-xl shadow-tinta/25 ring-1 ring-stone-300">
         <span class="hidden text-sm font-medium text-stone-600 sm:inline">Viendo</span>
         <span class="sr-only">Cambiar rubro</span>
         <select id="selector-rubro" class="h-10 max-w-60 cursor-pointer rounded-full bg-transparent pr-1 text-base focus:outline-none">

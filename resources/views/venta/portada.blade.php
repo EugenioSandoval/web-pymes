@@ -26,33 +26,19 @@
                     </span>
                 </h1>
                 <p class="min-h-[3.45rem] max-w-lg text-xl font-semibold leading-snug sm:text-2xl lg:min-h-[4.2rem]" data-portada="gancho">{{ $r['gancho'] }}</p>
-                <p class="max-w-lg leading-relaxed text-white/75 sm:text-lg">Una web que vende y recibe reservas a toda hora, y un panel privado para ordenar clientes, equipo, agenda y cotizaciones.</p>
+                <p class="max-w-lg leading-relaxed text-white/75 sm:text-lg">Desde una web sencilla hasta un sistema completo para vender, agendar y cotizar. Lo armamos según lo que tu negocio necesita.</p>
                 <div class="flex flex-wrap gap-2 sm:gap-3">
                     <a href="#simulador" class="group inline-flex items-center gap-2 rounded-full bg-white px-4 py-3.5 text-[15px] font-bold text-tinta sm:py-4 sm:text-base shadow-xl shadow-black/20 transition hover:-translate-y-0.5 sm:px-7">Pruébalo con tu rubro <x-icono nombre="flecha" class="size-5 transition group-hover:translate-x-1" /></a>
                     <a href="#contacto" class="inline-flex items-center rounded-full px-4 py-3.5 text-[15px] font-bold ring-2 sm:py-4 sm:text-base ring-white/40 transition hover:bg-white/10 hover:ring-white sm:px-7">Cotiza gratis</a>
                 </div>
             </div>
 
-            {{-- Funciones y panel en movimiento, siempre en la parte baja para no tapar rostros --}}
-            <div class="relative hidden items-end justify-end gap-4 pb-4 lg:flex" aria-hidden="true">
+            {{-- Aviso de ejemplo: chico y abajo, para no tapar la foto --}}
+            <div class="relative hidden items-end justify-end pb-5 lg:flex" aria-hidden="true">
                 @foreach ($rubros as $slug => $item)
-                    <div data-panel="{{ $slug }}" class="flex w-full items-end justify-end gap-4" @if ($slug !== $activo) hidden @endif>
-                        <ul class="flex flex-col items-end gap-2.5">
-                            @foreach ($item['funciones'] as $j => [$icono, $texto])
-                                <li class="entra flex items-center gap-2.5 rounded-full bg-tinta/80 py-2 pl-2 pr-4 text-[15px] font-semibold ring-1 ring-white/25 backdrop-blur-md" style="animation-delay: {{ 150 + $j * 130 }}ms">
-                                    <span class="grid size-8 place-items-center rounded-full bg-naranja"><x-icono :nombre="$icono" class="size-4.5" /></span>{{ $texto }}
-                                </li>
-                            @endforeach
-                        </ul>
-                        <div class="entra w-80 shrink-0 rounded-2xl bg-white p-4 text-tinta shadow-2xl shadow-black/40" style="animation-delay: 450ms">
-                            <p class="flex items-center justify-between text-sm font-bold"><span class="flex items-center gap-2"><x-logo class="size-5" />{{ $item['simulador']['panel'] }}</span><span class="latido size-2.5 rounded-full bg-emerald-500"></span></p>
-                            <div class="mt-3 space-y-1.5 text-[13px]">
-                                <div class="fila-nueva flex items-center justify-between gap-2 rounded-lg bg-emerald-50 px-3 py-2 font-semibold text-emerald-900"><span class="truncate">{{ $item['simulador']['servicios'][0][0] }}</span><span class="shrink-0">{{ $item['simulador']['horas'][1] }}</span></div>
-                                @foreach (array_slice($item['simulador']['filas'], 0, 1) as [$hora, $texto])
-                                    <div class="flex items-center justify-between gap-2 rounded-lg bg-stone-100 px-3 py-2"><span class="truncate">{{ $texto }}</span><span class="shrink-0 text-stone-600">{{ $hora }}</span></div>
-                                @endforeach
-                            </div>
-                        </div>
+                    <div data-panel="{{ $slug }}" class="entra flex items-center gap-3 rounded-full bg-white py-2.5 pl-4 pr-5 text-tinta shadow-2xl shadow-black/40" @if ($slug !== $activo) hidden @endif>
+                        <span class="latido size-2.5 shrink-0 rounded-full bg-emerald-500"></span>
+                        <span class="text-[15px] leading-tight"><strong>{{ $item['simulador']['servicios'][0][0] }}</strong> · {{ $item['simulador']['horas'][1] }}</span>
                     </div>
                 @endforeach
             </div>

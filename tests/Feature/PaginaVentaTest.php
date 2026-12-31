@@ -57,9 +57,17 @@ class PaginaVentaTest extends TestCase
         foreach (config('rubros') as $slug => $rubro) {
             $this->get('/?rubro='.$slug)->assertOk()->assertSee($rubro['gancho']);
             $this->assertCount(3, $rubro['funciones'], $slug);
-            $this->assertCount(4, $rubro['chat'], $slug);
             $this->assertCount(3, $rubro['antes'], $slug);
             $this->assertCount(3, $rubro['ahora'], $slug);
+        }
+    }
+
+    public function test_el_visitante_puede_marcar_lo_que_necesita(): void
+    {
+        $respuesta = $this->get('/')->assertOk()->assertSee('Tú dices qué necesitas');
+
+        foreach (config('negocio.modulos') as $modulo) {
+            $respuesta->assertSee('data-modulo="'.$modulo['titulo'].'"', false);
         }
     }
 }
