@@ -12,26 +12,6 @@
 // - Los negocios, personas y precios del simulador son de ejemplo.
 return [
 
-    'salud' => [
-        'nombre' => 'Salud y kinesiología', 'corto' => 'Salud', 'palabra' => 'centros de salud', 'icono' => 'salud',
-        'foto' => 'img/rubros/salud.webp', 'foco' => '50% 20%', // Pexels 8460414
-        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '40% 0%', // Pexels 8460412
-        'alt' => 'Profesional de la salud junto a una paciente sonriendo',
-        'gancho' => 'Tu agenda llena, sin vivir al teléfono.',
-        'detalle' => 'Reserva de horas, ficha digital y recordatorios para consultas y centros de salud.',
-        'funciones' => [['calendario', 'Reservas en línea'], ['documento', 'Ficha digital'], ['campana', 'Recordatorios']],
-        'simulador' => [
-            'negocio' => 'Centro Kine Sur', 'accion' => 'Reservar hora', 'pregunta_hora' => 'Elige tu hora',
-            'servicios' => [['Sesión de kinesiología', 25000], ['Evaluación inicial', 30000], ['Masaje descontracturante', 28000]],
-            'horas' => ['09:45', '11:30', '16:00', '17:15'],
-            'panel' => 'Agenda de hoy', 'contador' => 'Horas de hoy', 'cantidad' => 11, 'total' => 286000,
-            'filas' => [['09:00', 'Camila R. · Kinesiología'], ['10:30', 'Jorge M. · Evaluación'], ['15:00', 'Ana P. · Masaje']],
-        ],
-        'antes' => ['Recepción todo el día al teléfono', 'Pacientes que no llegan y dejan horas vacías', 'Fichas en papel o repartidas en planillas'],
-        'ahora' => ['Reservas desde la web las 24 horas', 'Recordatorio al paciente antes de su hora', 'La ficha de cada paciente en un solo lugar'],
-        'resultado' => 'Agenda más llena y recepción libre para atender.',
-    ],
-
     'dental' => [
         'nombre' => 'Clínicas dentales', 'corto' => 'Dental', 'palabra' => 'clínicas dentales', 'icono' => 'diente',
         'foto' => 'img/rubros/dental.webp', 'foco' => '55% 20%', // Pexels 5622001
@@ -50,6 +30,26 @@ return [
         'antes' => ['Presupuestos en papel que el paciente pierde', 'Nadie confirma la hora y el sillón queda vacío', 'Abonos y saldos anotados en un cuaderno'],
         'ahora' => ['Presupuesto en PDF por etapas, listo para enviar', 'Confirmación por WhatsApp el día antes', 'Saldo de cada paciente siempre al día'],
         'resultado' => 'Menos inasistencias y pacientes que terminan su tratamiento.',
+    ],
+
+    'salud' => [
+        'nombre' => 'Salud y kinesiología', 'corto' => 'Salud', 'palabra' => 'centros de salud', 'icono' => 'salud',
+        'foto' => 'img/rubros/salud.webp', 'foco' => '50% 20%', // Pexels 8460414
+        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '40% 0%', // Pexels 8460412
+        'alt' => 'Profesional de la salud junto a una paciente sonriendo',
+        'gancho' => 'Tu agenda llena, sin vivir al teléfono.',
+        'detalle' => 'Reserva de horas, ficha digital y recordatorios para consultas y centros de salud.',
+        'funciones' => [['calendario', 'Reservas en línea'], ['documento', 'Ficha digital'], ['campana', 'Recordatorios']],
+        'simulador' => [
+            'negocio' => 'Centro Kine Sur', 'accion' => 'Reservar hora', 'pregunta_hora' => 'Elige tu hora',
+            'servicios' => [['Sesión de kinesiología', 25000], ['Evaluación inicial', 30000], ['Masaje descontracturante', 28000]],
+            'horas' => ['09:45', '11:30', '16:00', '17:15'],
+            'panel' => 'Agenda de hoy', 'contador' => 'Horas de hoy', 'cantidad' => 11, 'total' => 286000,
+            'filas' => [['09:00', 'Camila R. · Kinesiología'], ['10:30', 'Jorge M. · Evaluación'], ['15:00', 'Ana P. · Masaje']],
+        ],
+        'antes' => ['Recepción todo el día al teléfono', 'Pacientes que no llegan y dejan horas vacías', 'Fichas en papel o repartidas en planillas'],
+        'ahora' => ['Reservas desde la web las 24 horas', 'Recordatorio al paciente antes de su hora', 'La ficha de cada paciente en un solo lugar'],
+        'resultado' => 'Agenda más llena y recepción libre para atender.',
     ],
 
     'veterinarias' => [
