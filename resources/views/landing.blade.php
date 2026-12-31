@@ -23,7 +23,7 @@
             <span class="whitespace-nowrap font-logo text-base font-extrabold tracking-tight min-[380px]:text-lg sm:text-xl">{{ $negocio['nombre'] }}</span>
         </a>
         <div class="hidden items-center gap-1 font-medium text-stone-700 lg:flex">
-            @foreach (['#simulador' => 'Pruébalo', '#caso-exito' => 'Caso de éxito', '#a-medida' => 'A tu medida', '#rubros' => 'Rubros', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
+            @foreach (['#simulador' => 'Pruébalo', '#caso-exito' => 'Casos de éxito', '#a-medida' => 'A tu medida', '#rubros' => 'Rubros', '#planes' => 'Planes', route('demo') => 'Demo'] as $enlace => $texto)
                 <a href="{{ $enlace }}" class="whitespace-nowrap rounded-full px-2.5 py-2 hover:bg-arena hover:text-tinta xl:px-3.5">{{ $texto }}</a>
             @endforeach
         </div>
