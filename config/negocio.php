@@ -12,7 +12,7 @@ return [
         [
             'nombre' => 'Web informativa',
             'para' => 'Para que te encuentren en Google y te escriban.',
-            'desde' => 250000,
+            'desde' => 450000,
             'mensual' => 25000,
             'destacado' => false,
             'incluye' => [
