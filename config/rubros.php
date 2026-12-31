@@ -15,7 +15,7 @@ return [
     'salud' => [
         'nombre' => 'Salud y kinesiología', 'corto' => 'Salud', 'palabra' => 'centros de salud', 'icono' => 'salud',
         'foto' => 'img/rubros/salud.webp', 'foco' => '50% 20%', // Pexels 8460414
-        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '50% 12%', // Pexels 8460157
+        'foto_tarjeta' => 'img/rubros/salud-tarjeta.webp', 'foco_tarjeta' => '40% 0%', // Pexels 8460412
         'alt' => 'Profesional de la salud junto a una paciente sonriendo',
         'gancho' => 'Tu agenda llena, sin vivir al teléfono.',
         'detalle' => 'Reserva de horas, ficha digital y recordatorios para consultas y centros de salud.',
@@ -34,8 +34,8 @@ return [
 
     'dental' => [
         'nombre' => 'Clínicas dentales', 'corto' => 'Dental', 'palabra' => 'clínicas dentales', 'icono' => 'diente',
-        'foto' => 'img/rubros/dental.webp', 'foco' => '40% 30%', // Pexels 8669945, sin logos
-        'foto_tarjeta' => 'img/rubros/dental-tarjeta.webp', 'foco_tarjeta' => '45% 20%', // Pexels 37458097, sin nombres ni logos
+        'foto' => 'img/rubros/dental.webp', 'foco' => '55% 20%', // Pexels 5622001
+        'foto_tarjeta' => 'img/rubros/dental-tarjeta.webp', 'foco_tarjeta' => '30% 15%', // Pexels 5622003
         'alt' => 'Paciente sonriendo mientras la atiende su dentista',
         'gancho' => 'Más tratamientos aceptados, menos sillones vacíos.',
         'detalle' => 'Agenda por sillón, presupuestos por etapas y control de abonos.',
@@ -55,7 +55,7 @@ return [
     'veterinarias' => [
         'nombre' => 'Veterinarias', 'corto' => 'Veterinarias', 'palabra' => 'veterinarias', 'icono' => 'huella',
         'foto' => 'img/rubros/veterinarias.webp', 'foco' => '40% 20%', // Pexels 6235650
-        'foto_tarjeta' => 'img/rubros/veterinarias-tarjeta.webp', 'foco_tarjeta' => '60% 40%', // Pexels 39550296
+        'foto_tarjeta' => 'img/rubros/veterinarias-tarjeta.webp', 'foco_tarjeta' => '45% 48%', // Pexels 6235664
         'alt' => 'Veterinario revisando a un perro pomerania en la consulta',
         'gancho' => 'Vacunas al día y dueños que vuelven.',
         'detalle' => 'Historia clínica por mascota, agenda, vacunas y peluquería.',
@@ -115,7 +115,7 @@ return [
     'talleres' => [
         'nombre' => 'Talleres y servicios técnicos', 'corto' => 'Talleres', 'palabra' => 'talleres', 'icono' => 'herramienta',
         'foto' => 'img/rubros/talleres.webp', 'foco' => '55% 35%', // Pexels 6870309
-        'foto_tarjeta' => 'img/rubros/talleres-tarjeta.webp', 'foco_tarjeta' => '55% 20%', // Pexels 36671775
+        'foto_tarjeta' => 'img/rubros/talleres-tarjeta.webp', 'foco_tarjeta' => '55% 0%', // Pexels 6870320
         'alt' => 'Mecánico sonriendo mientras revisa una orden en su tablet',
         'gancho' => 'Cotiza rápido, entrega a tiempo y que vuelvan.',
         'detalle' => 'Cotizaciones, órdenes de trabajo e historial por patente.',
@@ -135,7 +135,7 @@ return [
     'lavado' => [
         'nombre' => 'Lavado de autos', 'corto' => 'Lavado', 'palabra' => 'lavados de autos', 'icono' => 'gota',
         'foto' => 'img/rubros/lavado.webp', 'foco' => '50% 25%', // Pexels 31389834
-        'foto_tarjeta' => 'img/rubros/lavado-tarjeta.webp', 'foco_tarjeta' => '60% 50%', // Pexels 6873174
+        'foto_tarjeta' => 'img/rubros/lavado-tarjeta.webp', 'foco_tarjeta' => '0% 15%', // Pexels 31389836
         'alt' => 'Trabajador lavando una camioneta blanca con hidrolavadora',
         'gancho' => 'Llena también los lunes, no solo los sábados.',
         'detalle' => 'Reserva por bloque, planes mensuales y aviso de auto listo.',
@@ -155,7 +155,7 @@ return [
     'barberias' => [
         'nombre' => 'Barberías y peluquerías', 'corto' => 'Barberías', 'palabra' => 'barberías', 'icono' => 'tijera',
         'foto' => 'img/rubros/barberias.webp', 'foco' => '70% 30%', // Pexels 7518732
-        'foto_tarjeta' => 'img/rubros/barberias-tarjeta.webp', 'foco_tarjeta' => '50% 35%', // Pexels 2076930
+        'foto_tarjeta' => 'img/rubros/barberias-tarjeta.webp', 'foco_tarjeta' => '40% 0%', // otro recorte de la misma foto
         'alt' => 'Barbero atendiendo a un cliente en su barbería',
         'gancho' => 'Sillones ocupados y cero mensajes a medianoche.',
         'detalle' => 'Agenda por barbero, reservas en segundos y comisiones.',
@@ -175,7 +175,7 @@ return [
     'estetica' => [
         'nombre' => 'Estética y spa', 'corto' => 'Estética', 'palabra' => 'estética y spa', 'icono' => 'brillo',
         'foto' => 'img/rubros/estetica.webp', 'foco' => '62% 35%', // Pexels 25642668
-        'foto_tarjeta' => 'img/rubros/estetica-tarjeta.webp', 'foco_tarjeta' => '45% 25%', // Pexels 10600175
+        'foto_tarjeta' => 'img/rubros/estetica-tarjeta.webp', 'foco_tarjeta' => '90% 0%', // otro recorte de la misma foto
         'alt' => 'Esteticista realizando un tratamiento facial',
         'gancho' => 'Vende más packs y olvídate del cuaderno.',
         'detalle' => 'Reservas por sala, packs de sesiones y catálogo con precios.',
@@ -195,7 +195,7 @@ return [
     'cabanas' => [
         'nombre' => 'Cabañas y turismo rural', 'corto' => 'Cabañas', 'palabra' => 'cabañas', 'icono' => 'hoja',
         'foto' => 'img/rubros/cabanas.webp', 'foco' => '75% 50%', // Pexels 9956964
-        'foto_tarjeta' => 'img/rubros/cabanas-tarjeta.webp', 'foco_tarjeta' => '50% 50%', // Pexels 28625655
+        'foto_tarjeta' => 'img/rubros/cabanas-tarjeta.webp', 'foco_tarjeta' => '45% 50%', // otro recorte de la misma foto
         'alt' => 'Terraza de una cabaña de madera frente a un lago con montañas',
         'gancho' => 'Reservas con abono y sin fechas cruzadas.',
         'detalle' => 'Calendario de disponibilidad, abonos y promociones.',
