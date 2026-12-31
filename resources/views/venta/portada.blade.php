@@ -6,10 +6,13 @@
     {{-- Fotos --}}
     <div class="relative h-[19rem] overflow-hidden sm:h-[26rem] lg:absolute lg:bottom-28 lg:right-0 lg:top-0 lg:h-auto lg:w-[64%]">
         @foreach ($rubros as $slug => $item)
-            <img data-foto="{{ $slug }}" alt="{{ $item['alt'] }}"
-                @if ($slug === $activo) src="{{ Formato::foto($item['foto'], 1600) }}" fetchpriority="high" @else data-src="{{ Formato::foto($item['foto'], 1600) }}" aria-hidden="true" @endif
-                @class(['foto-portada absolute inset-0 size-full object-cover', 'activa' => $slug === $activo])
-                style="object-position: {{ $item['foco'] }}">
+            <div data-foto="{{ $slug }}" @class(['foto-portada absolute inset-0', 'activa' => $slug === $activo, 'dividida' => isset($item['foto_fondo'])]) @if ($slug !== $activo) aria-hidden="true" @endif>
+                {{-- Con 'foto_fondo' la portada se divide en diagonal: la principal va adelante y esa otra más atrás. --}}
+                @foreach (array_filter(['principal' => [$item['foto'], $item['foco'], $item['alt']], 'fondo' => isset($item['foto_fondo']) ? [$item['foto_fondo'], $item['foco_fondo'], $item['alt_fondo']] : null]) as $capa => [$foto, $foco, $alt])
+                    <img alt="{{ $alt }}" class="{{ $capa }} absolute inset-0 size-full object-cover" style="object-position: {{ $foco }}"
+                        @if ($slug === $activo) src="{{ Formato::foto($foto, 1600) }}" fetchpriority="high" @else data-src="{{ Formato::foto($foto, 1600) }}" @endif>
+                @endforeach
+            </div>
         @endforeach
         <div class="absolute inset-0 bg-gradient-to-t from-tinta via-tinta/10 to-transparent lg:hidden"></div>
         <div class="absolute inset-0 hidden bg-gradient-to-r from-tinta via-tinta/35 via-20% to-transparent to-45% lg:block"></div>
@@ -26,7 +29,7 @@
                     </span>
                 </h1>
                 <p class="min-h-[3.45rem] max-w-lg text-xl font-semibold leading-snug sm:text-2xl lg:min-h-[4.2rem]" data-portada="gancho">{{ $r['gancho'] }}</p>
-                <p class="max-w-lg leading-relaxed text-white/75 sm:text-lg">Desde una web sencilla hasta un sistema completo para vender, agendar y cotizar. Lo armamos según lo que tu negocio necesita.</p>
+                <p class="max-w-lg leading-relaxed text-white/75 sm:text-lg lg:max-w-sm xl:max-w-lg">Desde una web sencilla hasta un sistema completo para vender, agendar y cotizar. Lo armamos según lo que tu negocio necesita.</p>
                 <div class="flex flex-wrap gap-2 sm:gap-3">
                     <a href="#simulador" class="group inline-flex items-center gap-2 rounded-full bg-white px-4 py-3.5 text-[15px] font-bold text-tinta sm:py-4 sm:text-base shadow-xl shadow-black/20 transition hover:-translate-y-0.5 sm:px-7">Pruébalo con tu rubro <x-icono nombre="flecha" class="size-5 transition group-hover:translate-x-1" /></a>
                     <a href="#contacto" class="inline-flex items-center rounded-full px-4 py-3.5 text-[15px] font-bold ring-2 sm:py-4 sm:text-base ring-white/40 transition hover:bg-white/10 hover:ring-white sm:px-7">Cotiza gratis</a>

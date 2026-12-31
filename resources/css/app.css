@@ -39,6 +39,14 @@ h1.font-titulo { letter-spacing: -.04em; word-spacing: .06em; }
 .foto-portada { opacity: 0; transition: opacity .8s ease; }
 .foto-portada.activa { opacity: 1; animation: acercar 7s cubic-bezier(.2, .7, .2, 1) both; }
 
+/* Portada dividida: el corte diagonal baja de --arriba a --abajo, con una franja naranja entre las dos fotos */
+.dividida { --arriba: 50%; --abajo: 14%; --franja: 5px; }
+.dividida::before { content: ''; position: absolute; inset: 0; z-index: 1; background: var(--color-naranja); clip-path: polygon(calc(var(--arriba) - var(--franja)) 0, calc(var(--arriba) + 1px) 0, calc(var(--abajo) + 1px) 100%, calc(var(--abajo) - var(--franja)) 100%); }
+.dividida .principal { z-index: 1; clip-path: polygon(var(--arriba) 0, 100% 0, 100% 100%, var(--abajo) 100%); }
+.dividida .fondo { width: 50%; }
+@media (min-width: 64rem) { .dividida .fondo { width: 56%; height: 74%; filter: brightness(1.18); mask-image: linear-gradient(#000 75%, transparent); } }
+@media (min-width: 80rem) { .dividida { --arriba: 41%; --abajo: 5%; } .dividida .fondo { width: 43.5%; } }
+
 @keyframes palabra { from { clip-path: inset(0 100% 0 0 round 1rem); } to { clip-path: inset(0 0 0 0 round 1rem); } }
 .palabra { font-size: .84em; line-height: 1.2; }
 .palabra.cambia { animation: palabra .6s cubic-bezier(.2, .8, .2, 1); }
